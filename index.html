@@ -1,0 +1,2404 @@
+```html
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1E40AF" />
+  <title>COMBO APP • ਚਮਕੌਰ ਸਾਹਿਬ ਦੀ ਆਪਣੀ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ਸਰਵਿਸ</title>
+
+  <!-- Fast Preconnects for Font & Real HD Food Photos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.pexels.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@500;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              DEFAULT: '#1E40AF',
+              dark: '#172554',
+              light: '#3B82F6',
+            },
+            brandOrange: {
+              DEFAULT: '#F97316',
+              dark: '#EA580C',
+              light: '#FB923C',
+            },
+            brandGold: {
+              DEFAULT: '#FACC15',
+              dark: '#F59E0B',
+            },
+          },
+          fontFamily: {
+            punjabi: ['"Baloo Paaji 2"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Global Punjabi Typography & Smooth Native Mobile Scrolling */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: clip;
+      font-family: "Baloo Paaji 2", system-ui, -apple-system, sans-serif;
+      background-color: #F4F7FF;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Hide scrollbar cleanly on horizontal mobile tab strip */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Lightweight 4D Glossy Card Depth (Zero GPU Blur / Fast Mobile Paint) */
+    .card-4d {
+      box-shadow: 0 8px 20px -8px rgba(30, 64, 175, 0.2), 0 2px 6px rgba(15, 23, 42, 0.06);
+      transition: transform 0.16s ease;
+    }
+    .card-4d:active {
+      transform: scale(0.99);
+    }
+
+    /* Stable card for dense forms */
+    .card-panel {
+      box-shadow: 0 8px 20px -8px rgba(30, 64, 175, 0.16), 0 2px 6px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Fast Glossy Button Effect */
+    .btn-glossy {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.14s ease;
+    }
+    .btn-glossy::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 52% 0;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0) 100%);
+      pointer-events: none;
+    }
+
+    /* Lightweight Express Hot-Food Photo Cards (Zero Blur / 60fps Android Speed) */
+    .food-express-card {
+      background: #FFFFFF;
+      box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.14), 0 1px 4px rgba(15, 23, 42, 0.05);
+      contain: layout paint;
+    }
+    .food-tile {
+      transition: transform 0.14s ease;
+    }
+    .food-tile:active {
+      transform: scale(0.95);
+    }
+    @media (hover: hover) {
+      .food-tile:hover {
+        transform: translateY(-2px);
+      }
+    }
+    .food-photo-frame {
+      background-color: #FFF7ED;
+      box-shadow: 0 3px 10px -4px rgba(15, 23, 42, 0.22);
+    }
+    .food-photo-frame img {
+      display: block;
+    }
+
+    /* Keep complex hero artwork isolated for snappy scroll */
+    .truck-shell {
+      contain: layout paint;
+    }
+
+    /* Short One-Shot Filter Transition (Never Loops) */
+    .combo-card-enter {
+      animation: cardPop 0.2s ease-out both;
+    }
+    @keyframes cardPop {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="font-punjabi antialiased selection:bg-brandGold selection:text-royal-dark">
+
+  <!-- 1. SLIM SINGLE-LINE ANNOUNCEMENT BAR -->
+  <div class="w-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#F59E0B] text-royal-dark font-bold text-center px-2 py-1 text-[10.5px] sm:text-xs leading-tight shadow-sm relative z-40">
+    <span class="sm:hidden">ਲਾਂਚ ਆਫ਼ਰ: 50% ਤੱਕ ਛੋਟ • ਚਮਕੌਰ ਸਾਹਿਬ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ⚡</span>
+    <span class="hidden sm:inline">ਲਾਂਚ ਆਫ਼ਰ: ਪਹਿਲੇ ਆਰਡਰ 'ਤੇ 50% ਤੱਕ ਛੋਟ • ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ⚡</span>
+  </div>
+
+  <!-- COMPACT SOLID STICKY NAVBAR (No backdrop-blur for 60fps Android scroll) -->
+  <header class="sticky top-0 z-40 w-full bg-white border-b border-blue-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-2.5 sm:px-6 h-10 sm:h-14 flex items-center justify-between gap-2">
+      <a href="#" class="flex items-center gap-1.5 sm:gap-2 shrink-0 focus:outline-none" aria-label="COMBO APP">
+        <svg class="w-7 h-7 sm:w-9 sm:h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="56" height="56" rx="16" fill="#1E40AF" />
+          <path d="M12 10H52C54.5 10 56 12 56 15V24C44 29 20 29 8 24V15C8 12 9.5 10 12 10Z" fill="white" fill-opacity="0.14" />
+          <path d="M32 14L50 23.5L32 33L14 23.5L32 14Z" fill="#60A5FA" />
+          <path d="M14 23.5L32 33V50L14 40.5V23.5Z" fill="#1D4ED8" />
+          <path d="M50 23.5L32 33V50L50 40.5V23.5Z" fill="#1E3A8A" />
+          <path d="M35.5 12L21 34H31.5L28 52L43.5 29H33L35.5 12Z" fill="#F97316" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+        <div class="leading-none">
+          <div class="flex items-center font-extrabold tracking-tight text-base sm:text-xl">
+            <span class="text-royal">COMBO</span>
+            <span class="text-brandOrange ml-1">APP</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 font-bold text-slate-700 text-sm">
+        <a href="#combos" class="hover:text-royal transition-colors">ਸਮਾਨ ਦੇਖੋ</a>
+        <a href="#budget" class="hover:text-brandOrange transition-colors">ਬਜਟ ਆਫ਼ਰ</a>
+        <a href="#monthly-kirana" class="hover:text-emerald-700 transition-colors flex items-center gap-1">
+          <span>ਮਹੀਨਾਵਾਰ ਪਰਚੀ</span>
+          <span class="bg-emerald-100 text-emerald-800 text-[10px] font-extrabold px-2 py-0.5 rounded-full">ਨਵਾਂ</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <a href="#monthly-kirana" class="md:hidden text-[10px] font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-1 rounded-full whitespace-nowrap">
+          ਕਿਰਾਨਾ ਪਰਚੀ
+        </a>
+        <a href="#budget" class="btn-glossy bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-[10.5px] sm:text-xs px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full shadow-sm whitespace-nowrap">
+          ਹੁਣ ਆਰਡਰ ਕਰੋ
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full overflow-x-clip">
+    <!-- 2. COMPACT 20-MIN HOT FOOD SHOWCASE (8 VERIFIED REAL HD PHOTOS • FITS WITH TRUCK ABOVE THE FOLD) -->
+    <section class="w-full pt-1.5 pb-1 sm:pt-3 sm:pb-1.5 px-2 sm:px-6" aria-label="20 ਮਿੰਟ ਗਰਮ-ਗਰਮ ਖਾਣਾ ਤੇ ਮਠਿਆਈਆਂ">
+      <div class="food-express-card max-w-6xl mx-auto rounded-[18px] sm:rounded-[26px] border border-orange-100 overflow-hidden">
+        <!-- Slim Vibrant Top Brand Accent Line -->
+        <div class="h-0.5 sm:h-1 w-full bg-gradient-to-r from-[#F97316] via-[#FACC15] to-[#1E40AF]"></div>
+
+        <div class="px-2 py-1.5 sm:p-4 bg-gradient-to-b from-[#FFFBF5] via-[#FFFFFF] to-[#FFFFFF]">
+          <!-- Single-Line Compact Header Row -->
+          <div class="flex items-center justify-between gap-2 pb-1.5 sm:pb-2.5 border-b border-slate-100">
+            <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
+              <span class="inline-flex items-center gap-1 bg-gradient-to-r from-[#EA580C] to-[#F97316] text-white font-extrabold text-[10px] sm:text-xs px-2 sm:px-2.5 py-0.5 rounded-full whitespace-nowrap shrink-0">
+                ⚡ 20 ਮਿੰਟ
+              </span>
+              <div class="min-w-0">
+                <h2 class="font-extrabold text-[#0F172A] text-[12px] sm:text-[1.25rem] leading-tight truncate">
+                  ਗਰਮ ਖਾਣਾ ਤੇ ਮਠਿਆਈਆਂ
+                </h2>
+                <p class="hidden sm:block text-slate-600 font-semibold text-xs leading-snug">
+                  ਕਿਸੇ ਵੀ ਫੋਟੋ 'ਤੇ ਟੈਪ ਕਰੋ ਤੇ WhatsApp 'ਤੇ ਤੁਰੰਤ ਆਰਡਰ ਭੇਜੋ — ਸਿਰਫ਼ 20 ਮਿੰਟਾਂ ਵਿੱਚ ਡਿਲੀਵਰੀ।
+                </p>
+              </div>
+            </div>
+
+            <a
+              id="foodBannerWaBtn"
+              href="https://wa.me/919478585383?text=%E0%A8%B8%E0%A8%A4%E0%A8%BF%20%E0%A8%B8%E0%A9%8D%E0%A8%B0%E0%A9%80%20%E0%A8%85%E0%A8%95%E0%A8%BE%E0%A8%B2!%20%E0%A8%AE%E0%A9%88%E0%A8%A8%E0%A9%82%E0%A9%B0%2020%20%E0%A8%AE%E0%A8%BF%E0%A9%B0%E0%A8%9F%20%E0%A8%A1%E0%A8%BF%E0%A8%B2%E0%A9%80%E0%A8%B5%E0%A8%B0%E0%A9%80%20%E0%A8%B5%E0%A8%BF%E0%A9%B1%E0%A8%9A%20%E0%A8%97%E0%A8%B0%E0%A8%AE-%E0%A8%97%E0%A8%B0%E0%A8%AE%20%E0%A8%96%E0%A8%BE%E0%A8%A3%E0%A8%BE%20%E0%A8%86%E0%A8%B0%E0%A8%A1%E0%A8%B0%20%E0%A8%95%E0%A8%B0%E0%A8%A8%E0%A8%BE%20%E0%A8%B9%E0%A9%88%E0%A5%A4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center bg-[#16A34A] hover:bg-[#15803D] text-white font-extrabold text-[10px] sm:text-xs px-2.5 sm:px-4 py-1 sm:py-2 rounded-full shadow-sm whitespace-nowrap shrink-0 transition-colors"
+            >
+              <span class="sm:hidden">ਆਰਡਰ →</span>
+              <span class="hidden sm:inline">WhatsApp 'ਤੇ ਮੰਗਵਾਓ →</span>
+            </a>
+          </div>
+
+          <!-- 8 Real HD Food Photo Tiles (Compact 4x2 Mobile • 8x1 Desktop) -->
+          <div class="mt-1.5 sm:mt-2.5 grid grid-cols-4 lg:grid-cols-8 gap-x-1.5 gap-y-1 sm:gap-3 items-start">
+            <!-- 1. Burger -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ-ਗਰਮ ਬਰਗਰ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/20722055/pexels-photo-20722055.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ-ਗਰਮ ਬਰਗਰ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Burger';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਬਰਗਰ</span>
+            </a>
+
+            <!-- 2. Noodles -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ-ਗਰਮ ਨੂਡਲਜ਼" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ-ਗਰਮ ਨੂਡਲਜ਼"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Noodles';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਨੂਡਲਜ਼</span>
+            </a>
+
+            <!-- 3. Butter Naan -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ-ਗਰਮ ਬਟਰ ਨਾਨ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/20446413/pexels-photo-20446413.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ-ਗਰਮ ਬਟਰ ਨਾਨ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Naan';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਨਾਨ</span>
+            </a>
+
+            <!-- 4. Chole Bhature -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ-ਗਰਮ ਛੋਲੇ-ਭਟੂਰੇ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/11818239/pexels-photo-11818239.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ-ਗਰਮ ਛੋਲੇ-ਭਟੂਰੇ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Chole+Bhature';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਛੋਲੇ-ਭਟੂਰੇ</span>
+            </a>
+
+            <!-- 5. Khoye di Pinni -->
+            <a href="https://wa.me/919478585383" data-food-item="ਦੇਸੀ ਘਿਓ ਦੀ ਖੋਏ ਦੀ ਪਿੰਨੀ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/7986604/pexels-photo-7986604.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਦੇਸੀ ਘਿਓ ਦੀ ਖੋਏ ਦੀ ਪਿੰਨੀ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Pinni';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਖੋਏ ਦੀ ਪਿੰਨੀ</span>
+            </a>
+
+            <!-- 6. Gajrella -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ-ਗਰਮ ਗਜਰੇਲਾ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/20446409/pexels-photo-20446409.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ-ਗਰਮ ਗਜਰੇਲਾ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Gajrella';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਗਜਰੇਲਾ</span>
+            </a>
+
+            <!-- 7. Garam Gulab Jamun -->
+            <a href="https://wa.me/919478585383" data-food-item="ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/7406888/pexels-photo-7406888.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Gulab+Jamun';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਗੁਲਾਬ ਜਾਮੁਨ</span>
+            </a>
+
+            <!-- 8. Chocolate -->
+            <a href="https://wa.me/919478585383" data-food-item="ਚਾਕਲੇਟ" target="_blank" rel="noopener noreferrer" class="food-tile group flex flex-col items-center min-w-0 focus:outline-none">
+              <div class="food-photo-frame w-full h-[46px] sm:h-[68px] lg:h-auto lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden ring-1 ring-orange-200/70">
+                <img
+                  src="https://images.pexels.com/photos/4110100/pexels-photo-4110100.jpeg?auto=compress&cs=tinysrgb&w=360"
+                  alt="ਚਾਕਲੇਟ"
+                  decoding="async"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='https://placehold.co/320x320/FFF7ED/EA580C?text=Chocolate';"
+                />
+              </div>
+              <span class="mt-0.5 sm:mt-1.5 text-[9.5px] sm:text-[12px] font-extrabold text-slate-900 leading-[1.15] tracking-tight text-center max-w-full truncate">ਚਾਕਲੇਟ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOVE-THE-FOLD HERO BANNER (FOOD STRIP + FULL TRUCK VISIBLE IN FIRST MOBILE VIEW) -->
+    <section class="relative pt-1.5 pb-6 sm:pt-3 sm:pb-10 px-2 sm:px-6">
+      <div class="max-w-5xl mx-auto text-center relative z-10">
+        <h1 class="font-extrabold text-royal-dark text-[1.06rem] sm:text-[1.85rem] md:text-[2.1rem] leading-[1.16] sm:leading-[1.18] tracking-tight max-w-5xl mx-auto">
+          ਇਹ ਸਾਰਾ ਸਮਾਨ ਪਾਓ ਹੁਣ ਇੱਕ ਕਲਿੱਕ 'ਤੇ ਸਿਰਫ਼ ਘਰ ਬੈਠੇ ਬੈਠੇ
+        </h1>
+
+        <div class="mt-1 sm:mt-2 inline-flex items-center justify-center gap-1.5">
+          <span class="btn-glossy inline-flex items-center gap-1 bg-gradient-to-r from-[#F97316] via-[#FB923C] to-[#EA580C] text-white font-extrabold text-[11px] sm:text-base px-3 sm:px-5 py-0.5 sm:py-1 rounded-full shadow-md border border-yellow-200/80">
+            ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ⚡
+          </span>
+        </div>
+
+        <p class="mt-0.5 sm:mt-1.5 text-slate-600 font-semibold text-[9.5px] sm:text-sm max-w-2xl mx-auto leading-tight truncate sm:whitespace-normal px-1">
+          ਕਿਰਾਨਾ, ਮਨਿਹਾਰੀ, ਫ਼ੈਸ਼ਨ, ਜੁੱਤੇ, ਚਸ਼ਮੇ, ਪਰਫ਼ਿਊਮ ਤੇ ਪਤੰਗ-ਫਿਰਕੀ<span class="hidden sm:inline"> — ਸਭ ਕੁਝ ਇੱਕ ਥਾਂ 'ਤੇ, ਸਭ ਤੋਂ ਵਧੀਆ ਕੋਂਬੋ ਰੇਟ ਵਿੱਚ।</span>
+        </p>
+
+        <!-- CENTERPIECE 4D VISUAL SHOWCASE: TATA ACE (CHHOTA HATHI) - ZERO SVG FILTERS / ZERO LAG -->
+        <div class="mt-1.5 sm:mt-2.5 relative max-w-4xl mx-auto">
+          <div class="card-4d truck-shell relative rounded-[16px] sm:rounded-[26px] bg-gradient-to-b from-[#DBEAFE] via-[#EFF6FF] to-[#FFF7ED] border-2 border-white p-1 sm:p-3 overflow-hidden">
+            <div class="absolute top-1.5 right-1.5 sm:top-2.5 sm:right-2.5 z-20 bg-gradient-to-r from-[#FACC15] to-[#F59E0B] text-royal-dark font-extrabold text-[9px] sm:text-xs px-2 sm:px-3 py-0.5 sm:py-1 rounded-full shadow border border-white rotate-2">
+              50% ਤੱਕ ਛੋਟ ⚡
+            </div>
+
+            <div class="hidden sm:flex flex-wrap justify-center gap-1.5 mb-1.5 relative z-20">
+              <span class="bg-white text-royal font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-blue-100">ਕਿਰਾਨਾ</span>
+              <span class="bg-white text-pink-600 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-pink-100">ਮਨਿਹਾਰੀ ਤੇ ਕਾਸਮੈਟਿਕਸ</span>
+              <span class="bg-white text-indigo-700 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-indigo-100">ਫ਼ੈਸ਼ਨ ਕੱਪੜੇ</span>
+              <span class="bg-white text-orange-600 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-orange-100">ਜੁੱਤੇ ਤੇ ਸਨੀਕਰ</span>
+              <span class="bg-white text-slate-800 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-slate-200">ਚਸ਼ਮੇ</span>
+              <span class="bg-white text-purple-700 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-purple-100">ਪਰਫ਼ਿਊਮ</span>
+              <span class="bg-white text-amber-700 font-bold text-[11px] px-2.5 py-0.5 rounded-full shadow-sm border border-amber-200">ਪਤੰਗਾਂ ਤੇ ਫਿਰਕੀ</span>
+            </div>
+
+            <!-- Ultra-fast static SVG scene (No feDropShadow filter, no nested animations) -->
+            <div class="w-full relative z-10">
+              <svg viewBox="28 20 644 320" class="w-full h-auto max-h-[164px] sm:max-h-[245px] md:max-h-[275px] block select-none mx-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="COMBO APP Tata Ace mini-truck overflowing with groceries, cosmetics, clothes, shoes, eyewear, perfumes, and kites">
+                <ellipse cx="350" cy="185" rx="310" ry="145" fill="#FFFFFF" opacity="0.55" />
+                <g opacity="0.85">
+                  <path d="M88 102H164C172 102 178 96 178 88C178 81 172 75 165 75C162 64 152 57 141 57C131 57 123 63 119 71C115 69 110 68 105 69C96 71 90 78 89 87C83 89 80 95 82 99C83 101 85 102 88 102Z" fill="#FFFFFF" />
+                  <path d="M510 112H594C602 112 608 106 608 99C608 92 603 87 596 86C592 75 582 68 570 68C559 68 550 74 546 83C541 81 535 81 530 83C522 86 517 94 517 102C512 104 508 108 510 112Z" fill="#FFFFFF" />
+                </g>
+
+                <g fill="#BFDBFE" opacity="0.55">
+                  <rect x="65" y="232" width="38" height="62" rx="4" />
+                  <rect x="108" y="214" width="30" height="80" rx="4" />
+                  <path d="M123 196C113 196 108 205 108 214H138C138 205 133 196 123 196Z" />
+                  <rect x="556" y="220" width="42" height="74" rx="4" />
+                  <rect x="604" y="242" width="34" height="52" rx="4" />
+                </g>
+
+                <rect x="30" y="294" width="640" height="44" rx="22" fill="#1E293B" />
+                <line x1="78" y1="316" x2="132" y2="316" stroke="#FACC15" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+                <line x1="196" y1="316" x2="256" y2="316" stroke="#FACC15" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+                <line x1="448" y1="316" x2="508" y2="316" stroke="#FACC15" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+                <line x1="568" y1="316" x2="622" y2="316" stroke="#FACC15" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+
+                <!-- Kites -->
+                <g>
+                  <path d="M276 92C282 114 258 128 242 156" stroke="#F97316" stroke-width="2" stroke-dasharray="4 3" fill="none" />
+                  <polygon points="274,26 308,58 276,92 242,58" fill="#F97316" stroke="#FFFFFF" stroke-width="2.5" />
+                  <polygon points="274,26 308,58 275,58" fill="#FACC15" />
+                  <polygon points="242,58 276,92 275,58" fill="#2563EB" />
+                  <line x1="274" y1="26" x2="276" y2="92" stroke="#FFFFFF" stroke-width="1.5" />
+                  <path d="M242 58Q275 46 308 58" stroke="#FFFFFF" stroke-width="1.5" fill="none" />
+                  <polygon points="276,92 266,104 286,104" fill="#EC4899" />
+                </g>
+                <g transform="translate(-72, 16) scale(0.68)">
+                  <polygon points="274,26 308,58 276,92 242,58" fill="#22C55E" stroke="#FFFFFF" stroke-width="2.5" />
+                  <polygon points="274,26 308,58 275,58" fill="#FACC15" />
+                  <polygon points="276,92 266,104 286,104" fill="#F97316" />
+                </g>
+
+                <g stroke="#F97316" stroke-width="4" stroke-linecap="round" opacity="0.65">
+                  <line x1="56" y1="234" x2="100" y2="234" />
+                  <line x1="42" y1="254" x2="94" y2="254" stroke="#2563EB" />
+                  <line x1="68" y1="274" x2="108" y2="274" />
+                </g>
+
+                <!-- Ground Shadow (Static crisp ellipse) -->
+                <ellipse cx="352" cy="300" rx="228" ry="13" fill="#020617" opacity="0.42" />
+
+                <!-- Tata Ace Mini-Truck -->
+                <g>
+                  <!-- Cargo Items -->
+                  <rect x="132" y="138" width="56" height="72" rx="12" fill="#F59E0B" stroke="#B45309" stroke-width="2" />
+                  <path d="M138 148Q160 156 182 148" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity="0.7" />
+                  <text x="160" y="175" text-anchor="middle" fill="#78350F" font-size="12" font-weight="800">ਆਟਾ</text>
+
+                  <rect x="192" y="128" width="32" height="66" rx="8" fill="#FACC15" stroke="#92400E" stroke-width="2" />
+                  <rect x="200" y="116" width="16" height="14" rx="4" fill="#DC2626" />
+                  <rect x="196" y="150" width="24" height="22" rx="4" fill="#FFFFFF" opacity="0.92" />
+                  <circle cx="208" cy="161" r="6" fill="#F59E0B" />
+
+                  <rect x="228" y="144" width="36" height="52" rx="7" fill="#EF4444" stroke="#991B1B" stroke-width="2" />
+                  <rect x="234" y="158" width="24" height="14" rx="3" fill="#FACC15" />
+
+                  <rect x="266" y="132" width="58" height="20" rx="8" fill="#4F46E5" stroke="#312E81" stroke-width="1.8" />
+                  <rect x="270" y="150" width="58" height="19" rx="8" fill="#EC4899" stroke="#831843" stroke-width="1.8" />
+                  <rect x="264" y="168" width="60" height="20" rx="8" fill="#14B8A6" stroke="#115E59" stroke-width="1.8" />
+
+                  <rect x="330" y="126" width="32" height="50" rx="9" fill="#A855F7" stroke="#FFFFFF" stroke-width="2" />
+                  <rect x="340" y="112" width="12" height="14" rx="3" fill="#FACC15" stroke="#B45309" stroke-width="1.5" />
+                  <rect x="336" y="140" width="20" height="20" rx="4" fill="#FFFFFF" opacity="0.9" />
+                  <circle cx="346" cy="150" r="4" fill="#9333EA" />
+
+                  <rect x="176" y="162" width="13" height="28" rx="3" fill="#1E293B" />
+                  <path d="M177 162L188 152V162H177Z" fill="#E11D48" />
+                  <circle cx="246" cy="134" r="14" fill="none" stroke="#FACC15" stroke-width="5" />
+                  <circle cx="256" cy="134" r="14" fill="none" stroke="#EC4899" stroke-width="4" />
+
+                  <g transform="translate(290, 96) rotate(-14)">
+                    <path d="M0 32C6 22 18 14 26 6L36 16C44 20 56 22 64 26C70 29 70 38 62 40H4C-2 40 -2 35 0 32Z" fill="#F97316" stroke="#FFFFFF" stroke-width="2" />
+                    <rect x="2" y="34" width="64" height="8" rx="4" fill="#FFFFFF" />
+                    <line x1="28" y1="14" x2="40" y2="22" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(216, 98)">
+                    <rect x="0" y="0" width="22" height="15" rx="6" fill="#0F172A" stroke="#FACC15" stroke-width="2" />
+                    <rect x="28" y="0" width="22" height="15" rx="6" fill="#0F172A" stroke="#FACC15" stroke-width="2" />
+                    <path d="M22 6H28" stroke="#FACC15" stroke-width="2.5" />
+                  </g>
+
+                  <g transform="translate(362, 138)">
+                    <rect x="0" y="0" width="20" height="44" rx="5" fill="#F59E0B" stroke="#92400E" stroke-width="1.5" />
+                    <rect x="-4" y="0" width="28" height="6" rx="2" fill="#78350F" />
+                    <rect x="-4" y="38" width="28" height="6" rx="2" fill="#78350F" />
+                    <line x1="2" y1="12" x2="18" y2="12" stroke="#FFFFFF" stroke-width="2" />
+                    <line x1="2" y1="20" x2="18" y2="20" stroke="#EF4444" stroke-width="2" />
+                    <line x1="2" y1="28" x2="18" y2="28" stroke="#FFFFFF" stroke-width="2" />
+                  </g>
+
+                  <!-- Rear Body -->
+                  <path d="M116 184H390V282H132C122 282 116 276 116 266V184Z" fill="#F8FAFC" stroke="#1E40AF" stroke-width="3" />
+                  <rect x="122" y="192" width="262" height="72" rx="10" fill="#1E40AF" />
+                  <path d="M122 246H384V256C384 260 380 264 374 264H132C126 264 122 260 122 256V246Z" fill="#F97316" />
+                  <g transform="translate(136, 203)">
+                    <rect x="0" y="0" width="34" height="34" rx="9" fill="#FFFFFF" />
+                    <path d="M20 5L10 19H17L15 29L25 15H18L20 5Z" fill="#F97316" />
+                  </g>
+                  <text x="180" y="231" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="0.5">COMBO</text>
+                  <text x="296" y="231" fill="#FACC15" font-size="30" font-weight="800" letter-spacing="0.5">APP</text>
+
+                  <rect x="148" y="278" width="368" height="14" rx="4" fill="#1E293B" />
+
+                  <!-- Front Cabin -->
+                  <path d="M402 152H486C504 152 518 164 526 184L552 212C564 222 570 236 570 254V274C570 280 564 286 556 286H402V152Z" fill="#F8FAFC" stroke="#1E40AF" stroke-width="3" />
+                  <path d="M404 154H484C498 154 508 161 515 171H404V154Z" fill="#1E40AF" />
+                  <path d="M404 236H566V250H404V236Z" fill="#F97316" />
+                  <path d="M424 166H482C493 166 502 173 508 184L526 214H424V166Z" fill="#1E3A8A" stroke="#1E40AF" stroke-width="2" />
+                  <path d="M446 170L464 170L444 210H428L446 170Z" fill="#93C5FD" opacity="0.45" />
+                  <line x1="422" y1="166" x2="422" y2="274" stroke="#CBD5E1" stroke-width="2" />
+                  <rect x="434" y="226" width="18" height="5" rx="2.5" fill="#1E40AF" />
+                  <rect x="524" y="192" width="12" height="22" rx="4" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.5" />
+                  <text x="488" y="268" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="800">COMBO APP</text>
+                  <path d="M554 238H570V258H558C554 258 552 254 552 250V242C552 239 553 238 554 238Z" fill="#FEF08A" stroke="#F59E0B" stroke-width="2" />
+                  <rect x="550" y="264" width="28" height="18" rx="6" fill="#0F172A" />
+                  <rect x="114" y="250" width="8" height="18" rx="3" fill="#EF4444" />
+
+                  <!-- Wheels -->
+                  <circle cx="204" cy="290" r="36" fill="#0F172A" />
+                  <circle cx="486" cy="290" r="36" fill="#0F172A" />
+
+                  <g>
+                    <circle cx="204" cy="294" r="30" fill="#1E293B" stroke="#020617" stroke-width="3" />
+                    <circle cx="204" cy="294" r="16" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" />
+                    <circle cx="204" cy="294" r="6" fill="#F97316" />
+                    <rect x="202" y="278" width="4" height="8" rx="1" fill="#475569" />
+                    <rect x="202" y="302" width="4" height="8" rx="1" fill="#475569" />
+                    <rect x="188" y="292" width="8" height="4" rx="1" fill="#475569" />
+                    <rect x="212" y="292" width="8" height="4" rx="1" fill="#475569" />
+                  </g>
+
+                  <g>
+                    <circle cx="486" cy="294" r="30" fill="#1E293B" stroke="#020617" stroke-width="3" />
+                    <circle cx="486" cy="294" r="16" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" />
+                    <circle cx="486" cy="294" r="6" fill="#F97316" />
+                    <rect x="484" y="278" width="4" height="8" rx="1" fill="#475569" />
+                    <rect x="484" y="302" width="4" height="8" rx="1" fill="#475569" />
+                    <rect x="470" y="292" width="8" height="4" rx="1" fill="#475569" />
+                    <rect x="494" y="292" width="8" height="4" rx="1" fill="#475569" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <div class="flex sm:hidden flex-wrap justify-center gap-1 mt-0.5 pb-0.5">
+              <span class="bg-white text-royal font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-blue-100 leading-none">ਕਿਰਾਨਾ</span>
+              <span class="bg-white text-pink-600 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-pink-100 leading-none">ਮਨਿਹਾਰੀ</span>
+              <span class="bg-white text-indigo-700 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-indigo-100 leading-none">ਫ਼ੈਸ਼ਨ</span>
+              <span class="bg-white text-orange-600 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-orange-100 leading-none">ਜੁੱਤੇ</span>
+              <span class="bg-white text-slate-800 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-slate-200 leading-none">ਚਸ਼ਮੇ</span>
+              <span class="bg-white text-purple-700 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-purple-100 leading-none">ਪਰਫ਼ਿਊਮ</span>
+              <span class="bg-white text-amber-700 font-bold text-[8.5px] px-1.5 py-0.5 rounded-full shadow-sm border border-amber-200 leading-none">ਪਤੰਗਾਂ</span>
+            </div>
+          </div>
+
+          <div class="mt-1.5 sm:mt-3 rounded-xl sm:rounded-2xl bg-gradient-to-r from-[#172554] via-[#1E40AF] to-[#EA580C] p-0.5 shadow-md border-2 border-[#FACC15]">
+            <div class="rounded-[10px] sm:rounded-[14px] px-2.5 py-1 sm:py-2.5 text-center">
+              <p class="text-white font-extrabold text-[11.5px] sm:text-lg md:text-xl leading-tight">
+                COMBO APP ਦੀ ਸਰਵਿਸ ਹੁਣ ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਵੀ ਸ਼ੁਰੂ!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA BUTTONS -->
+        <div class="mt-4 sm:mt-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3 max-w-3xl mx-auto">
+          <a href="#combos" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#1E40AF] to-[#2563EB] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9m12-9l2 9M9 22a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z"/>
+            </svg>
+            ਐਪ ਤੋਂ ਆਰਡਰ ਕਰੋ
+          </a>
+          <a href="#monthly-kirana" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#0F766E] to-[#16A34A] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md border border-emerald-200/60">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+            </svg>
+            ਮਹੀਨਾਵਾਰ ਕਿਰਾਨਾ ਪਰਚੀ
+          </a>
+          <a id="heroWhatsappBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#EA580C] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md">
+            <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+              <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+            </svg>
+            WhatsApp ਆਰਡਰ
+          </a>
+        </div>
+
+        <!-- Direct WhatsApp-Only Number Link -->
+        <p class="mt-2.5 text-xs sm:text-sm font-bold text-slate-700">
+          ਸਿੱਧਾ WhatsApp ਆਰਡਰ:
+          <a id="heroWhatsappNumberLink" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="text-[#15803D] font-extrabold hover:underline ml-1">+91 94785 85383</a>
+        </p>
+
+        <!-- QUICK PHONE NUMBER CAPTURE BAR (Directly hands off to WhatsApp button) -->
+        <form id="callbackForm" class="mt-4 max-w-xl mx-auto" novalidate>
+          <div class="card-panel bg-white rounded-2xl p-2 flex flex-col sm:flex-row gap-2 border border-blue-100">
+            <div class="flex-1 flex items-center gap-2 px-3 py-2 bg-slate-50 rounded-xl border border-slate-200 focus-within:border-royal transition-colors">
+              <span class="font-extrabold text-royal text-sm shrink-0">+91</span>
+              <input
+                id="callbackPhone"
+                type="tel"
+                inputmode="numeric"
+                maxlength="10"
+                placeholder="ਆਪਣਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ"
+                class="w-full bg-transparent outline-none text-slate-900 font-bold text-base placeholder:text-slate-400"
+              />
+            </div>
+            <button type="submit" class="btn-glossy bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-base px-6 py-3 rounded-xl shadow-sm whitespace-nowrap">
+              ਕਾਲ ਬੈਕ ਪਾਓ
+            </button>
+          </div>
+          <div id="callbackFeedback" class="hidden mt-3 text-sm font-bold px-4 py-3 rounded-xl"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3B. 2ND PAGE: ALL-IN-ONE SERVICES & 20-MIN EXPRESS LIST (IN PUNJABI) -->
+    <section id="all-services" class="py-8 sm:py-12 px-3 sm:px-6 scroll-mt-16" aria-label="ਸਾਡੀਆਂ ਸਾਰੀਆਂ ਸਹੂਲਤਾਂ">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-6">
+          <span class="inline-block bg-gradient-to-r from-[#1E40AF] to-[#2563EB] text-white font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full shadow-sm mb-2.5">
+            ਸਭ ਕੁਝ ਇੱਕੋ ਕਲਿੱਕ 'ਤੇ • ਚਮਕੌਰ ਸਾਹਿਬ
+          </span>
+          <h2 class="font-extrabold text-2xl sm:text-4xl text-royal-dark leading-tight">
+            ਘਰ ਬੈਠੇ ਪਾਓ ਇਹ ਸਾਰੀਆਂ ਸੇਵਾਵਾਂ ਤੇ ਸਮਾਨ
+          </h2>
+        </div>
+
+        <!-- 4 Core Service Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+          <!-- 1. Vehicle Parking Service & On-Road Emergency -->
+          <article class="card-4d bg-white rounded-[24px] p-4 sm:p-5 border-2 border-blue-100 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-2.5">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#1E40AF] to-[#3B82F6] text-white flex items-center justify-center shadow-sm shrink-0 text-xl" aria-hidden="true">
+                  🚗
+                </div>
+                <span class="bg-blue-100 text-royal font-extrabold text-[11px] px-2.5 py-0.5 rounded-full">
+                  ਐਮਰਜੈਂਸੀ ਤੇ ਸਰਵਿਸ
+                </span>
+              </div>
+              <p class="font-extrabold text-royal-dark text-base sm:text-lg leading-snug">
+                ਤੁਹਾਡੀ ਗੱਡੀ / ਬਾਈਕ ਦੀ ਪਾਰਕਿੰਗ 'ਚ ਖੜ੍ਹੀ ਦੀ ਸਰਵਿਸ, ਆਨ-ਰੋਡ ਐਮਰਜੈਂਸੀ ਰਿਪੇਅਰ ਜਾਂ ਪੰਕਚਰ ਸਿਰਫ਼ ਇੱਕ ਕਲਿੱਕ 'ਤੇ।
+              </p>
+            </div>
+            <a
+              href="https://wa.me/919478585383"
+              data-service-item="ਗੱਡੀ / ਬਾਈਕ ਪਾਰਕਿੰਗ ਸਰਵਿਸ, ਐਮਰਜੈਂਸੀ ਰਿਪੇਅਰ ਜਾਂ ਪੰਕਚਰ"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 btn-glossy inline-flex items-center justify-center bg-[#1E40AF] hover:bg-[#172554] text-white font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-sm"
+            >
+              ਮਕੈਨਿਕ / ਪੰਕਚਰ ਬੁਲਾਓ →
+            </a>
+          </article>
+
+          <!-- 2. Monthly Kirana -->
+          <article class="card-4d bg-white rounded-[24px] p-4 sm:p-5 border-2 border-emerald-100 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-2.5">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0F766E] to-[#16A34A] text-white flex items-center justify-center shadow-sm shrink-0 text-xl" aria-hidden="true">
+                  🛒
+                </div>
+                <span class="bg-emerald-100 text-emerald-800 font-extrabold text-[11px] px-2.5 py-0.5 rounded-full">
+                  ਮਹੀਨਾਵਾਰ ਰਾਸ਼ਨ
+                </span>
+              </div>
+              <p class="font-extrabold text-royal-dark text-base sm:text-lg leading-snug">
+                ਤੁਹਾਡਾ ਹਰ ਮਹੀਨੇ ਦਾ ਕਿਰਾਨਾ ਸਮਾਨ।
+              </p>
+            </div>
+            <a
+              href="#monthly-kirana"
+              class="mt-4 btn-glossy inline-flex items-center justify-center bg-[#16A34A] hover:bg-[#15803D] text-white font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-sm"
+            >
+              ਕਿਰਾਨਾ ਪਰਚੀ ਭੇਜੋ →
+            </a>
+          </article>
+
+          <!-- 3. Daily Essential Home Products -->
+          <article class="card-4d bg-white rounded-[24px] p-4 sm:p-5 border-2 border-sky-100 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-2.5">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0284C7] to-[#38BDF8] text-white flex items-center justify-center shadow-sm shrink-0 text-xl" aria-hidden="true">
+                  🏠
+                </div>
+                <span class="bg-sky-100 text-sky-800 font-extrabold text-[11px] px-2.5 py-0.5 rounded-full">
+                  ਡੇਲੀ ਯੂਜ਼ ਸਮਾਨ
+                </span>
+              </div>
+              <p class="font-extrabold text-royal-dark text-base sm:text-lg leading-snug">
+                ਹਰ ਰੋਜ਼ ਦੇ ਜ਼ਰੂਰੀ ਘਰ ਦੇ ਪ੍ਰੋਡਕਟਸ।
+              </p>
+            </div>
+            <a
+              href="https://wa.me/919478585383"
+              data-service-item="ਹਰ ਰੋਜ਼ ਦੇ ਜ਼ਰੂਰੀ ਘਰ ਦੇ ਪ੍ਰੋਡਕਟਸ"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 btn-glossy inline-flex items-center justify-center bg-[#0284C7] hover:bg-[#0369A1] text-white font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-sm"
+            >
+              ਘਰ ਦਾ ਸਮਾਨ ਮੰਗਵਾਓ →
+            </a>
+          </article>
+
+          <!-- 4. Fashion, Mobile, Cosmetics & Wedding Rental Dresses -->
+          <article class="card-4d bg-white rounded-[24px] p-4 sm:p-5 border-2 border-pink-100 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-2.5">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#DB2777] to-[#7C3AED] text-white flex items-center justify-center shadow-sm shrink-0 text-xl" aria-hidden="true">
+                  👗
+                </div>
+                <span class="bg-pink-100 text-pink-800 font-extrabold text-[11px] px-2.5 py-0.5 rounded-full">
+                  ਸੇਮ ਡੇ ਹੋਮ ਡਿਲੀਵਰੀ
+                </span>
+              </div>
+              <p class="font-extrabold text-royal-dark text-base sm:text-lg leading-snug">
+                ਫ਼ੈਸ਼ਨ, ਮੋਬਾਈਲ, ਕਾਸਮੈਟਿਕਸ, ਵਿਆਹ-ਸ਼ਾਦੀ ਲਈ ਰੈਂਟ 'ਤੇ ਡਰੈੱਸਾਂ ਅਤੇ ਹੋਰ ਸਭ ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਦੀਆਂ ਚੀਜ਼ਾਂ ਇੱਕ ਕਲਿੱਕ 'ਤੇ ਸੇਮ ਡੇ ਘਰ ਬੈਠੇ ਪ੍ਰਾਪਤ ਕਰੋ।
+              </p>
+            </div>
+            <a
+              href="https://wa.me/919478585383"
+              data-service-item="ਫ਼ੈਸ਼ਨ, ਮੋਬਾਈਲ, ਕਾਸਮੈਟਿਕਸ ਜਾਂ ਵਿਆਹ-ਸ਼ਾਦੀ ਲਈ ਰੈਂਟ 'ਤੇ ਡਰੈੱਸ"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 btn-glossy inline-flex items-center justify-center bg-gradient-to-r from-[#DB2777] to-[#7C3AED] text-white font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-sm"
+            >
+              WhatsApp 'ਤੇ ਆਰਡਰ / ਬੁੱਕ ਕਰੋ →
+            </a>
+          </article>
+        </div>
+
+        <!-- 5. Highlighted 20-Minute Superfast Delivery Banner -->
+        <article class="mt-4 sm:mt-5 card-4d rounded-[26px] bg-gradient-to-r from-[#F97316] via-[#FACC15] to-[#1E40AF] p-0.5 sm:p-1">
+          <div class="bg-gradient-to-b from-[#FFFBF5] via-white to-[#FFF7ED] rounded-[24px] p-4 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 bg-gradient-to-r from-[#EA580C] to-[#F97316] text-white font-extrabold text-xs sm:text-sm px-3.5 py-1 rounded-full shadow-sm">
+                ⚡ 20 ਮਿੰਟ ਫ਼ਾਸਟ ਡਿਲੀਵਰੀ ਸਪੈਸ਼ਲ
+              </span>
+              <span class="bg-amber-100 text-amber-900 border border-amber-200 font-extrabold text-[11px] sm:text-xs px-3 py-1 rounded-full">
+                ਬ੍ਰੇਕਫਾਸਟ • ਲੰਚ • ਡਿਨਰ
+              </span>
+            </div>
+
+            <p class="font-extrabold text-[#0F172A] text-base sm:text-xl leading-relaxed">
+              ਇਸ ਦੇ ਨਾਲ ਹੀ 20 ਮਿੰਟ ਡਿਲੀਵਰੀ ਵਿੱਚ ਪਰੌਂਠੇ, ਸਾਗ, ਦੇਸੀ ਘਿਓ, ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ, ਬਰਗਰ, ਪਿੰਨੀ, ਖੋਇਆ, ਪਨੀਰ, ਜੂਸ, ਨਿਗ੍ਹਾ ਦੀ ਐਨਕ, ਹੇਅਰ ਕਲਰਜ਼, ਪਰਫ਼ਿਊਮ, ਮੋਬਾਈਲ ਅਸੈੱਸਰੀਜ਼, ਹੈਲਥ ਇਕੁਇਪਮੈਂਟ ਅਤੇ ਬ੍ਰੇਕਫਾਸਟ, ਲੰਚ, ਡਿਨਰ ਦੀ ਸਭ ਤੋਂ ਫ਼ਾਸਟ ਸਰਵਿਸ ਪਾਓ!
+            </p>
+
+            <!-- Tap-to-Order WhatsApp Quick Chips -->
+            <div class="mt-4 flex flex-wrap gap-1.5 sm:gap-2">
+              <a href="https://wa.me/919478585383" data-service-item="ਗਰਮ ਪਰੌਂਠੇ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਪਰੌਂਠੇ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਸਾਗ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਦੇਸੀ ਘਿਓ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਦੇਸੀ ਘਿਓ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਬਰਗਰ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਬਰਗਰ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਖੋਏ ਦੀ ਪਿੰਨੀ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਪਿੰਨੀ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਤਾਜ਼ਾ ਖੋਇਆ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਖੋਇਆ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਤਾਜ਼ਾ ਪਨੀਰ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਪਨੀਰ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਤਾਜ਼ਾ ਜੂਸ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਜੂਸ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਨਿਗ੍ਹਾ ਦੀ ਐਨਕ / ਫ਼੍ਰੇਮ" target="_blank" rel="noopener noreferrer" class="bg-white border border-blue-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਨਿਗ੍ਹਾ ਦੀ ਐਨਕ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਹੇਅਰ ਕਲਰਜ਼" target="_blank" rel="noopener noreferrer" class="bg-white border border-purple-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਹੇਅਰ ਕਲਰਜ਼</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਪਰਫ਼ਿਊਮ" target="_blank" rel="noopener noreferrer" class="bg-white border border-purple-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਪਰਫ਼ਿਊਮ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਮੋਬਾਈਲ ਅਸੈੱਸਰੀਜ਼" target="_blank" rel="noopener noreferrer" class="bg-white border border-blue-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਮੋਬਾਈਲ ਅਸੈੱਸਰੀਜ਼</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਹੈਲਥ ਇਕੁਇਪਮੈਂਟ" target="_blank" rel="noopener noreferrer" class="bg-white border border-emerald-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਹੈਲਥ ਇਕੁਇਪਮੈਂਟ</a>
+              <a href="https://wa.me/919478585383" data-service-item="ਬ੍ਰੇਕਫਾਸਟ / ਲੰਚ / ਡਿਨਰ" target="_blank" rel="noopener noreferrer" class="bg-white border border-orange-200 text-slate-900 font-bold text-xs sm:text-sm px-3 py-1 rounded-full shadow-sm">ਬ੍ਰੇਕਫਾਸਟ / ਲੰਚ / ਡਿਨਰ</a>
+            </div>
+
+            <div class="mt-4">
+              <a
+                href="https://wa.me/919478585383"
+                data-service-item="20 ਮਿੰਟ ਫ਼ਾਸਟ ਡਿਲੀਵਰੀ (ਖਾਣਾ / ਸਮਾਨ)"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-glossy w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#EA580C] text-white font-extrabold text-sm sm:text-base px-6 py-3 rounded-2xl shadow-md"
+              >
+                ⚡ 20 ਮਿੰਟ ਫ਼ਾਸਟ ਆਰਡਰ WhatsApp 'ਤੇ ਕਰੋ →
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. MAIN SERVICE PROMISE CARD -->
+    <section class="py-10 sm:py-14 px-3 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="card-4d rounded-[28px] bg-gradient-to-br from-[#172554] via-[#1E40AF] to-[#F97316] p-5 sm:p-8 text-white border-2 border-white/60 relative overflow-hidden">
+          <div class="relative z-10 text-center max-w-3xl mx-auto">
+            <span class="inline-block bg-[#FACC15] text-royal-dark font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full shadow-sm mb-3">
+              ਆਰਡਰ ਕਰਨ ਦੇ ਆਸਾਨ ਤਰੀਕੇ ⚡
+            </span>
+            <h2 class="font-extrabold text-xl sm:text-2xl md:text-3xl leading-snug">
+              ਬੇਸ਼ੱਕ ਤੁਸੀਂ ਸਾਡੀ ਐਪ ਤੋਂ ਸਮਾਨ ਖਰੀਦੋ, ਮਹੀਨੇ ਦੀ ਇਕੱਠੀ ਕਿਰਾਨਾ ਪਰਚੀ ਭੇਜੋ ਜਾਂ ਸ਼ਹਿਰ ਦੇ ਦੁਕਾਨਦਾਰ ਨੂੰ WhatsApp 'ਤੇ ਆਰਡਰ ਲਿਖਵਾਓ — ਤੁਹਾਡਾ ਆਰਡਰ ਤੁਰੰਤ ਸੇਮ ਡੇ ਤੁਹਾਡੇ ਦਰਵਾਜ਼ੇ 'ਤੇ ਲੈ ਕੇ ਆਵਾਂਗੇ!
+            </h2>
+          </div>
+
+          <div class="relative z-10 mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-md flex flex-col justify-between border-b-4 border-royal">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-royal to-blue-500 text-white flex items-center justify-center shadow-sm shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                    </svg>
+                  </div>
+                  <span class="bg-blue-100 text-royal font-extrabold text-xs px-3 py-1 rounded-full">ਤਰੀਕਾ 1</span>
+                </div>
+                <h3 class="font-extrabold text-xl text-royal-dark leading-snug">
+                  ਐਪ / ਵੈੱਬਸਾਈਟ ਤੋਂ ਕੋਂਬੋ ਆਰਡਰ ਕਰੋ
+                </h3>
+                <p class="mt-2 text-slate-600 font-semibold text-sm sm:text-base">
+                  ਤਿਆਰ ਡਿਸਕਾਊਂਟ ਵਾਲੇ ਕੋਂਬੋ ਦੇਖੋ ਤੇ ਚੁਣੋ
+                </p>
+              </div>
+              <a href="#combos" class="mt-5 btn-glossy w-full inline-flex items-center justify-center gap-2 bg-royal text-white font-extrabold text-base py-3 rounded-xl shadow-sm">
+                ਕੋਂਬੋ ਦੇਖੋ →
+              </a>
+            </div>
+
+            <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-md flex flex-col justify-between border-b-4 border-brandOrange">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#F97316] to-[#F59E0B] text-white flex items-center justify-center shadow-sm shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2"/>
+                    </svg>
+                  </div>
+                  <span class="bg-orange-100 text-orange-700 font-extrabold text-xs px-3 py-1 rounded-full">ਤਰੀਕਾ 2</span>
+                </div>
+                <h3 class="font-extrabold text-xl text-royal-dark leading-snug">
+                  ਮਹੀਨੇ ਦੀ ਇਕੱਠੀ ਕਿਰਾਨਾ ਪਰਚੀ ਭੇਜੋ ਤੇ ਰੇਟ ਪੱਕੇ ਕਰੋ
+                </h3>
+                <p class="mt-2 text-slate-600 font-semibold text-sm sm:text-base">
+                  ਆਪਣੀ ਲਿਸਟ ਬਣਾਓ — ਦੁਕਾਨਦਾਰ ਰੇਟ ਭਰ ਕੇ ਵਾਪਸ ਭੇਜੇਗਾ, ਤੁਸੀਂ ਸੌਦੇ ਤੇ ਕੀਮਤ ਚੈੱਕ ਕਰਕੇ ਹਾਂ ਕਰੋ!
+                </p>
+              </div>
+              <a href="#monthly-kirana" class="mt-5 btn-glossy w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-base py-3 rounded-xl shadow-sm">
+                ਪਰਚੀ ਤਿਆਰ ਕਰੋ →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE BUDGET CALCULATOR -->
+    <section id="budget" class="py-10 sm:py-14 px-3 sm:px-6 scroll-mt-16">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-6">
+          <div class="inline-block bg-gradient-to-r from-[#FACC15] to-[#F59E0B] text-royal-dark font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full shadow-sm mb-3">
+            ਖ਼ਾਸ ਬੱਚਤ ਕੈਲਕੁਲੇਟਰ 💰
+          </div>
+          <h2 class="font-extrabold text-2xl sm:text-4xl text-royal-dark leading-tight">
+            ਆਪਣਾ ਬਜਟ ਲਿਖੋ ਤੇ ਡਿਸਕਾਊਂਟ ਪਾਓ
+          </h2>
+          <p class="mt-2 inline-block bg-orange-100 text-orange-800 border border-orange-200 font-bold text-sm sm:text-lg px-4 py-1.5 rounded-2xl">
+            ਤੁਸੀਂ ਆਪਣੇ ਬਜਟ ਦੇ ਹਿਸਾਬ ਨਾਲ ਪੈਸੇ ਲਿਖ ਕੇ ਸਾਡੇ ਤੋਂ ਡਿਸਕਾਊਂਟ ਲੈ ਸਕਦੇ ਹੋ!
+          </p>
+        </div>
+
+        <div class="card-panel bg-white rounded-[28px] p-5 sm:p-8 border-2 border-blue-100">
+          <div>
+            <label class="block font-extrabold text-royal-dark text-base sm:text-lg mb-3">
+              1. ਕਿਹੜਾ ਸਮਾਨ ਚਾਹੀਦਾ ਹੈ? (ਇੱਕ ਜਾਂ ਵੱਧ ਚੁਣੋ)
+            </label>
+            <div id="budgetChips" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3"></div>
+          </div>
+
+          <div class="mt-6">
+            <label for="budgetInput" class="block font-extrabold text-royal-dark text-base sm:text-lg mb-3">
+              2. ਆਪਣਾ ਬਜਟ ਲਿਖੋ (₹ ਵਿੱਚ)
+            </label>
+            <div class="flex flex-col sm:flex-row gap-3">
+              <div class="relative flex-1">
+                <span class="absolute left-4 top-1/2 -translate-y-1/2 font-extrabold text-2xl text-royal">₹</span>
+                <input
+                  id="budgetInput"
+                  type="number"
+                  inputmode="numeric"
+                  min="100"
+                  step="50"
+                  value="1000"
+                  class="w-full pl-11 pr-4 py-3.5 text-xl font-extrabold text-royal-dark bg-slate-50 border-2 border-slate-200 rounded-2xl outline-none focus:border-royal"
+                />
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" data-quick-budget="500" class="quick-budget-btn flex-1 sm:flex-none px-4 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-blue-50 text-royal border-2 border-blue-100">
+                  ₹500
+                </button>
+                <button type="button" data-quick-budget="1000" class="quick-budget-btn flex-1 sm:flex-none px-4 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-royal text-white border-2 border-royal shadow-sm">
+                  ₹1000
+                </button>
+                <button type="button" data-quick-budget="2000" class="quick-budget-btn flex-1 sm:flex-none px-4 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-blue-50 text-royal border-2 border-blue-100">
+                  ₹2000
+                </button>
+              </div>
+            </div>
+            <p id="budgetError" class="hidden mt-2 text-sm font-bold text-red-600"></p>
+          </div>
+
+          <button
+            id="calculateBtn"
+            type="button"
+            class="mt-6 btn-glossy w-full bg-gradient-to-r from-[#F97316] via-[#FB923C] to-[#EA580C] text-white font-extrabold text-lg sm:text-xl py-4 rounded-2xl shadow-md"
+          >
+            ਵਧੀਆ ਡਿਸਕਾਊਂਟ ਆਫ਼ਰ ਪਾਓ ⚡
+          </button>
+
+          <div id="budgetResult" class="hidden mt-6 rounded-2xl bg-gradient-to-br from-[#FEFCE8] via-[#FFFFFF] to-[#FFF7ED] border-2 border-[#F59E0B] p-5 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-amber-200">
+              <span class="font-extrabold text-royal-dark text-lg sm:text-xl">🎉 ਤੁਹਾਡਾ ਖ਼ਾਸ ਕੋਂਬੋ ਆਫ਼ਰ ਤਿਆਰ ਹੈ!</span>
+              <span id="resDiscountBadge" class="bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-sm px-3.5 py-1 rounded-full shadow-sm"></span>
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base">
+              <div class="bg-white rounded-xl p-3 border border-amber-100">
+                <div class="text-slate-500 font-bold text-xs">ਤੁਹਾਡਾ ਚੁਣਿਆ ਸਮਾਨ:</div>
+                <div id="resItems" class="font-extrabold text-royal-dark mt-0.5"></div>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-amber-100">
+                <div class="text-slate-500 font-bold text-xs">ਤੁਹਾਡਾ ਬਜਟ:</div>
+                <div id="resBudget" class="font-extrabold text-royal text-xl mt-0.5"></div>
+              </div>
+              <div class="bg-emerald-50 rounded-xl p-3 border border-emerald-200">
+                <div class="text-emerald-700 font-bold text-xs">ਅੰਦਾਜ਼ਨ ਬੱਚਤ:</div>
+                <div id="resSavings" class="font-extrabold text-emerald-700 text-2xl mt-0.5"></div>
+              </div>
+              <div class="bg-blue-50 rounded-xl p-3 border border-blue-200">
+                <div class="text-royal font-bold text-xs">ਮਿਲਣ ਵਾਲੇ ਸਮਾਨ ਦੀ ਅੰਦਾਜ਼ਨ ਕੀਮਤ (MRP):</div>
+                <div id="resMrp" class="font-extrabold text-royal-dark text-2xl mt-0.5"></div>
+              </div>
+            </div>
+
+            <p class="mt-3 text-xs text-slate-600 font-semibold">
+              * ਅਸਲੀ ਛੋਟ ਸਮਾਨ ਅਤੇ ਦਿਨ ਦੇ ਆਫ਼ਰ ਮੁਤਾਬਕ ਬਦਲ ਸਕਦੀ ਹੈ।
+            </p>
+
+            <a
+              id="resWhatsappBtn"
+              href="https://wa.me/919478585383"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 btn-glossy w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#15803D] text-white font-extrabold text-base sm:text-lg py-3.5 rounded-2xl shadow-md"
+            >
+              ਇਹ ਆਫ਼ਰ WhatsApp 'ਤੇ ਲਓ →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MONTHLY BULK KIRANA LIST & SHOPKEEPER CONFIRMATION FLOW -->
+    <section id="monthly-kirana" class="py-10 sm:py-16 px-3 sm:px-6 scroll-mt-16">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center gap-1.5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full shadow-sm mb-3">
+            ਨਵੀਂ ਸਹੂਲਤ • ਥੋਕ ਤੇ ਮਹੀਨਾਵਾਰ ਸੌਦਾ 📝
+          </div>
+          <h2 class="font-extrabold text-2xl sm:text-4xl text-royal-dark leading-tight">
+            ਮਹੀਨੇ ਦੀ ਇਕੱਠੀ ਕਿਰਾਨਾ ਪਰਚੀ
+          </h2>
+          <p class="mt-2 text-slate-600 font-semibold text-sm sm:text-lg max-w-3xl mx-auto leading-relaxed">
+            ਸ਼ਹਿਰ ਤੋਂ ਮਹੀਨੇ ਦਾ ਇਕੱਠਾ ਰਾਸ਼ਨ ਚੁੱਕਦੇ ਹੋ? ਆਪਣੀ ਪਰਚੀ ਇੱਥੇ ਭਰੋ — ਦੁਕਾਨਦਾਰ ਰੇਟ ਭਰ ਕੇ ਲਿਸਟ ਵਾਪਸ ਤੁਹਾਨੂੰ ਭੇਜੇਗਾ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਪੱਕਾ ਕਰ ਸਕੋ ਕਿ <strong class="text-royal-dark">ਸਾਰੇ ਸੌਦੇ ਤੇ ਕੀਮਤਾਂ ਸਹੀ ਹਨ!</strong>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-5">
+          <div class="bg-white rounded-2xl px-4 py-3 border border-blue-100 shadow-sm flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-blue-100 text-royal font-extrabold flex items-center justify-center shrink-0">1</span>
+            <div class="text-left leading-tight">
+              <div class="font-extrabold text-royal-dark text-sm">ਗ੍ਰਾਹਕ ਪਰਚੀ ਭਰੇ</div>
+              <div class="text-xs text-slate-500 font-semibold">ਲਿਸਟ ਬਣਾ ਕੇ ਦੁਕਾਨਦਾਰ ਨੂੰ ਭੇਜੇ</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl px-4 py-3 border border-orange-100 shadow-sm flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-orange-100 text-brandOrange font-extrabold flex items-center justify-center shrink-0">2</span>
+            <div class="text-left leading-tight">
+              <div class="font-extrabold text-royal-dark text-sm">ਦੁਕਾਨਦਾਰ ਰੇਟ ਲਾਏ</div>
+              <div class="text-xs text-slate-500 font-semibold">ਸਟਾਕ ਤੇ ਅਸਲੀ ਰੇਟ ਭਰ ਕੇ ਵਾਪਸ ਭੇਜੇ</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl px-4 py-3 border border-emerald-100 shadow-sm flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0">3</span>
+            <div class="text-left leading-tight">
+              <div class="font-extrabold text-royal-dark text-sm">ਗ੍ਰਾਹਕ ਸੌਦੇ ਪੱਕੇ ਕਰੇ</div>
+              <div class="text-xs text-slate-500 font-semibold">ਲਿਸਟ ਚੈੱਕ ਕਰਕੇ "ਸਹੀ ਹਨ" ਦਬਾਏ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-panel bg-white rounded-[28px] border-2 border-emerald-100 overflow-hidden">
+          <div class="bg-slate-50 border-b border-slate-200 p-2 sm:p-3">
+            <div class="grid grid-cols-3 gap-1.5 sm:gap-2">
+              <button id="mkTabCustomer" type="button" class="mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-royal text-white shadow-sm">
+                1. ਗ੍ਰਾਹਕ ਪਰਚੀ
+              </button>
+              <button id="mkTabShopkeeper" type="button" class="mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-white text-slate-700 border border-slate-200">
+                2. ਦੁਕਾਨਦਾਰ ਪੈਨਲ
+              </button>
+              <button id="mkTabConfirm" type="button" class="mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-white text-slate-700 border border-slate-200">
+                3. ਪੁਸ਼ਟੀ ਸਕ੍ਰੀਨ
+              </button>
+            </div>
+          </div>
+
+          <div id="mkToast" class="hidden mx-4 sm:mx-6 mt-4 rounded-xl px-4 py-3 text-sm font-bold border"></div>
+
+          <!-- TAB 1: CUSTOMER -->
+          <div id="mkPanelCustomer" class="p-4 sm:p-7">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <h3 class="font-extrabold text-royal-dark text-base sm:text-lg">
+                  ਆਮ ਮਹੀਨੇ ਦਾ ਸਮਾਨ (ਇੱਕ ਟੈਪ ਨਾਲ ਜੋੜੋ):
+                </h3>
+                <span class="text-xs font-bold text-slate-500">ਬਦਲਣ ਲਈ ਲਿਸਟ ਵਿੱਚ ਮਾਤਰਾ ਸੋਧ ਸਕਦੇ ਹੋ</span>
+              </div>
+              <div id="mkQuickStaples" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="mt-5 bg-blue-50/70 rounded-2xl p-3.5 sm:p-4 border border-blue-100">
+              <div class="font-extrabold text-royal text-sm mb-2.5">ਹੋਰ ਕੋਈ ਸਮਾਨ ਜਾਂ ਖ਼ਾਸ ਬ੍ਰੈਂਡ ਲਿਖੋ:</div>
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+                <input id="mkCustomName" type="text" placeholder="ਜਿਵੇਂ: ਆਸ਼ੀਰਵਾਦ ਆਟਾ / ਬਦਾਮ / ਚਾਹ ਪੱਤੀ" class="sm:col-span-6 w-full px-3.5 py-2.5 rounded-xl bg-white border-2 border-blue-100 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+                <input id="mkCustomQty" type="text" placeholder="ਮਾਤਰਾ (ਜਿਵੇਂ: 10 ਕਿਲੋ / 2 ਪੈਕ)" class="sm:col-span-4 w-full px-3.5 py-2.5 rounded-xl bg-white border-2 border-blue-100 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+                <button id="mkAddCustomBtn" type="button" class="sm:col-span-2 btn-glossy bg-royal text-white font-extrabold text-base py-2.5 rounded-xl shadow-sm">
+                  + ਜੋੜੋ
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <h3 class="font-extrabold text-royal-dark text-base sm:text-lg flex items-center gap-2">
+                  <span>ਤੁਹਾਡੀ ਕਿਰਾਨਾ ਪਰਚੀ</span>
+                  <span id="mkItemCount" class="bg-royal text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full">0</span>
+                </h3>
+                <button id="mkClearListBtn" type="button" class="text-xs sm:text-sm font-bold text-red-600 hover:underline px-2 py-1">
+                  ਸਾਰੀ ਲਿਸਟ ਖ਼ਾਲੀ ਕਰੋ
+                </button>
+              </div>
+              <div id="mkCustomerList" class="space-y-2"></div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-200">
+              <h3 class="font-extrabold text-royal-dark text-base sm:text-lg mb-3">
+                ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ (ਤਾਂ ਜੋ ਦੁਕਾਨਦਾਰ ਪੱਕੀ ਲਿਸਟ ਵਾਪਸ ਭੇਜ ਸਕੇ):
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div>
+                  <label for="mkCustName" class="block text-xs font-bold text-slate-600 mb-1">ਗ੍ਰਾਹਕ ਦਾ ਨਾਮ</label>
+                  <input id="mkCustName" type="text" placeholder="ਜਿਵੇਂ: ਜਗਜੀਤ ਸਿੰਘ" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border-2 border-slate-200 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+                </div>
+                <div>
+                  <label for="mkCustPhone" class="block text-xs font-bold text-slate-600 mb-1">WhatsApp ਨੰਬਰ (10 ਅੰਕ)</label>
+                  <input id="mkCustPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border-2 border-slate-200 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+                </div>
+                <div>
+                  <label for="mkCustAddress" class="block text-xs font-bold text-slate-600 mb-1">ਪਿੰਡ / ਮੁਹੱਲਾ / ਸ਼ਹਿਰ</label>
+                  <input id="mkCustAddress" type="text" placeholder="ਜਿਵੇਂ: ਚਮਕੌਰ ਸਾਹਿਬ" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border-2 border-slate-200 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+                </div>
+              </div>
+              <div class="mt-3">
+                <label for="mkCustNote" class="block text-xs font-bold text-slate-600 mb-1">ਖ਼ਾਸ ਹਦਾਇਤ (ਵਿਕਲਪਿਕ)</label>
+                <input id="mkCustNote" type="text" placeholder="ਜਿਵੇਂ: ਵਧੀਆ ਕੁਆਲਿਟੀ ਵਾਲੀ ਦਾਲ ਦੇਣਾ, ਸ਼ਾਮ 5 ਵਜੇ ਤੱਕ ਡਿਲੀਵਰੀ" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border-2 border-slate-200 font-bold text-slate-900 text-base outline-none focus:border-royal" />
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a id="mkSendToShopWaBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#15803D] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md text-center">
+                ਲਿਸਟ ਦੁਕਾਨਦਾਰ ਨੂੰ WhatsApp 'ਤੇ ਭੇਜੋ →
+              </a>
+              <button id="mkOpenInShopkeeperBtn" type="button" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md">
+                ਦੁਕਾਨਦਾਰ ਪੈਨਲ ਵਿੱਚ ਰੇਟ ਪਾਓ →
+              </button>
+            </div>
+
+            <div class="mt-4 bg-amber-50 border border-amber-200 rounded-2xl px-4 py-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs sm:text-sm">
+              <span class="font-bold text-amber-900">
+                📄 ਜੇ ਕਾਗਜ਼ 'ਤੇ ਪਰਚੀ ਲਿਖੀ ਹੋਈ ਹੈ, ਤਾਂ ਉਸ ਦੀ ਫੋਟੋ ਸਿੱਧੀ WhatsApp 'ਤੇ ਵੀ ਭੇਜ ਸਕਦੇ ਹੋ।
+              </span>
+              <a id="mkPaperSlipWaBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="font-extrabold text-royal underline whitespace-nowrap shrink-0">
+                ਫ਼ੋਟੋ ਭੇਜਣ ਲਈ WhatsApp ਖੋਲ੍ਹੋ →
+              </a>
+            </div>
+          </div>
+
+          <!-- TAB 2: SHOPKEEPER -->
+          <div id="mkPanelShopkeeper" class="hidden p-4 sm:p-7">
+            <div class="bg-orange-50 border border-orange-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-brandOrange text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full">ਦੁਕਾਨਦਾਰ ਮੋਡ</span>
+                  <span id="mkShopOrderId" class="font-extrabold text-royal-dark text-sm">ਆਰਡਰ #CB-1001</span>
+                </div>
+                <p id="mkShopCustInfo" class="mt-1 text-xs sm:text-sm font-bold text-slate-700">
+                  ਗ੍ਰਾਹਕ ਵੱਲੋਂ ਆਈ ਲਿਸਟ ਵਿੱਚ ਰੇਟ ਭਰੋ ਅਤੇ ਉਪਲਬਧਤਾ ਚੈੱਕ ਕਰੋ।
+                </p>
+              </div>
+              <div class="w-full sm:w-56 shrink-0">
+                <label for="mkShopCustPhoneInput" class="block text-[11px] font-bold text-slate-600 mb-1">ਗ੍ਰਾਹਕ ਦਾ WhatsApp ਨੰਬਰ</label>
+                <input id="mkShopCustPhoneInput" type="tel" inputmode="numeric" maxlength="10" placeholder="98XXXXXXXX" class="w-full px-3 py-2 rounded-xl bg-white border-2 border-orange-200 font-bold text-slate-900 text-sm outline-none focus:border-brandOrange" />
+              </div>
+            </div>
+
+            <details class="mt-4 bg-slate-50 border border-slate-200 rounded-2xl p-3.5">
+              <summary class="font-extrabold text-royal text-sm sm:text-base cursor-pointer select-none">
+                📋 ਗ੍ਰਾਹਕ ਨੇ WhatsApp 'ਤੇ ਲਿਸਟ ਭੇਜੀ ਹੈ? ਇੱਥੇ ਪੇਸਟ ਕਰਕੇ ਆਟੋ-ਲਿਸਟ ਬਣਾਓ
+              </summary>
+              <div class="mt-3 space-y-2.5">
+                <textarea id="mkPasteBox" rows="3" placeholder="ਹਰ ਸਮਾਨ ਨਵੀਂ ਲਾਈਨ ਵਿੱਚ ਪੇਸਟ ਕਰੋ, ਜਿਵੇਂ:&#10;ਆਟਾ - 10 ਕਿਲੋ&#10;ਬਾਸਮਤੀ ਚੌਲ - 5 ਕਿਲੋ&#10;ਖੰਡ - 5 ਕਿਲੋ" class="w-full p-3 rounded-xl bg-white border-2 border-slate-200 font-bold text-sm text-slate-900 outline-none focus:border-royal"></textarea>
+                <button id="mkParsePasteBtn" type="button" class="btn-glossy bg-royal text-white font-extrabold text-sm px-4 py-2 rounded-xl">
+                  ਲਿਸਟ ਤਿਆਰ ਕਰੋ
+                </button>
+              </div>
+            </details>
+
+            <div class="mt-5">
+              <h3 class="font-extrabold text-royal-dark text-base sm:text-lg mb-2.5">
+                ਰੇਟ ਭਰੋ ਅਤੇ ਸਟਾਕ ਦੀ ਜਾਂਚ ਕਰੋ:
+              </h3>
+              <div id="mkShopRows" class="space-y-2.5"></div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-2xl p-3 border border-slate-200 grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <input id="mkShopAddName" type="text" placeholder="ਨਵਾਂ ਸਮਾਨ ਜੋੜੋ" class="sm:col-span-5 px-3 py-2 rounded-xl bg-white border border-slate-300 font-bold text-sm outline-none focus:border-royal" />
+              <input id="mkShopAddQty" type="text" placeholder="ਮਾਤਰਾ (1 ਪੈਕ)" class="sm:col-span-3 px-3 py-2 rounded-xl bg-white border border-slate-300 font-bold text-sm outline-none focus:border-royal" />
+              <input id="mkShopAddRate" type="number" inputmode="numeric" min="0" placeholder="ਰੇਟ ₹" class="sm:col-span-2 px-3 py-2 rounded-xl bg-white border border-slate-300 font-bold text-sm outline-none focus:border-royal" />
+              <button id="mkShopAddBtn" type="button" class="sm:col-span-2 bg-royal text-white font-extrabold text-sm py-2 rounded-xl">
+                + ਸ਼ਾਮਲ ਕਰੋ
+              </button>
+            </div>
+
+            <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
+              <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 grid grid-cols-2 gap-3">
+                <div>
+                  <label for="mkShopDiscount" class="block text-xs font-bold text-slate-600 mb-1">ਥੋਕ / ਖ਼ਾਸ ਛੋਟ (₹)</label>
+                  <input id="mkShopDiscount" type="number" inputmode="numeric" min="0" value="0" class="w-full px-3 py-2 rounded-xl bg-white border-2 border-slate-200 font-extrabold text-emerald-700 text-base outline-none focus:border-emerald-500" />
+                </div>
+                <div>
+                  <label for="mkShopDelivery" class="block text-xs font-bold text-slate-600 mb-1">ਡਿਲੀਵਰੀ ਚਾਰਜ (₹)</label>
+                  <input id="mkShopDelivery" type="number" inputmode="numeric" min="0" value="0" class="w-full px-3 py-2 rounded-xl bg-white border-2 border-slate-200 font-extrabold text-royal-dark text-base outline-none focus:border-royal" />
+                </div>
+              </div>
+
+              <div class="bg-gradient-to-br from-blue-50 to-emerald-50 rounded-2xl p-4 border-2 border-blue-200">
+                <div class="flex justify-between text-sm font-bold text-slate-700">
+                  <span>ਸਮਾਨ ਦਾ ਕੁੱਲ ਜੋੜ:</span>
+                  <span id="mkShopSubtotal">₹0</span>
+                </div>
+                <div class="mt-2 pt-2 border-t border-blue-200 flex justify-between items-baseline">
+                  <span class="font-extrabold text-royal-dark text-base">ਪੱਕਾ ਬਿੱਲ (Final):</span>
+                  <span id="mkShopFinalTotal" class="font-extrabold text-2xl sm:text-3xl text-emerald-700">₹0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a id="mkSendBackToCustWaBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#15803D] text-white font-extrabold text-base px-5 py-3.5 rounded-2xl shadow-md text-center">
+                ਪੱਕੀ ਲਿਸਟ ਗ੍ਰਾਹਕ ਨੂੰ WhatsApp 'ਤੇ ਭੇਜੋ →
+              </a>
+              <button id="mkPreviewConfirmBtn" type="button" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#1E40AF] to-[#2563EB] text-white font-extrabold text-base px-5 py-3.5 rounded-2xl shadow-md">
+                ਗ੍ਰਾਹਕ ਵਾਲੀ ਪੁਸ਼ਟੀ ਸਕ੍ਰੀਨ ਦੇਖੋ →
+              </button>
+            </div>
+            <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 font-semibold">
+              <span>* ਨੋਟ: ਹੁਣ ਇਹ ਲਿੰਕ/WhatsApp ਰਾਹੀਂ ਕੰਮ ਕਰਦਾ ਹੈ; ਭਵਿੱਖ ਵਿੱਚ ਡੇਟਾਬੇਸ (Supabase) ਨਾਲ ਆਟੋ-ਸਿੰਕ ਜੋੜ ਸਕਦੇ ਹਾਂ।</span>
+              <button id="mkCopyConfirmLinkBtn" type="button" class="font-extrabold text-royal underline">
+                ਪੁਸ਼ਟੀ ਲਿੰਕ ਕਾਪੀ ਕਰੋ
+              </button>
+            </div>
+          </div>
+
+          <!-- TAB 3: CONFIRMATION -->
+          <div id="mkPanelConfirm" class="hidden p-4 sm:p-7">
+            <div id="mkConfirmBanner" class="hidden mb-4 bg-emerald-50 border-2 border-emerald-400 text-emerald-900 rounded-2xl px-4 py-3 font-extrabold text-sm sm:text-base"></div>
+            <div id="mkConfirmContent"></div>
+
+            <div id="mkConfirmNoteWrap" class="hidden mt-4 bg-amber-50 border-2 border-amber-200 rounded-2xl p-4">
+              <label for="mkConfirmChangeNote" class="block font-extrabold text-amber-900 text-sm mb-2">
+                ਕਿਹੜੇ ਸਮਾਨ ਜਾਂ ਮਾਤਰਾ ਵਿੱਚ ਬਦਲਾਅ ਕਰਵਾਉਣਾ ਹੈ?
+              </label>
+              <textarea id="mkConfirmChangeNote" rows="3" placeholder="ਜਿਵੇਂ: ਚੌਲ 5 ਕਿਲੋ ਦੀ ਥਾਂ 2 ਕਿਲੋ ਕਰ ਦਿਓ, ਅਤੇ 1 ਪੈਕਟ ਚਾਹ ਪੱਤੀ ਹੋਰ ਪਾ ਦਿਓ।" class="w-full p-3 rounded-xl bg-white border border-amber-300 font-bold text-sm text-slate-900 outline-none focus:border-brandOrange"></textarea>
+              <a id="mkConfirmSendChangeBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="mt-3 btn-glossy w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-base py-3 rounded-xl shadow-sm">
+                ਬਦਲਾਅ ਦੀ ਬੇਨਤੀ ਦੁਕਾਨਦਾਰ ਨੂੰ WhatsApp 'ਤੇ ਭੇਜੋ →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CATEGORY & COMBO SHOWCASE GRID -->
+    <section id="combos" class="py-10 sm:py-16 px-3 sm:px-6 scroll-mt-16">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="font-extrabold text-2xl sm:text-4xl text-royal-dark leading-tight">
+            ਸਮਾਨ ਦੇਖੋ ਅਤੇ ਕੋਂਬੋ ਚੁਣੋ
+          </h2>
+          <p class="mt-2 text-slate-600 font-semibold text-sm sm:text-lg">
+            ਚਮਕੌਰ ਸਾਹਿਬ ਦੇ ਹਰ ਘਰ ਲਈ ਖ਼ਾਸ ਬੱਚਤ ਵਾਲੇ ਪੈਕ
+          </p>
+        </div>
+
+        <div class="no-scrollbar flex items-center gap-2 overflow-x-auto pb-3 mb-6 -mx-3 px-3 sm:mx-0 sm:px-0 sm:justify-center sm:flex-wrap" id="filterTabs"></div>
+        <div id="combosGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="bg-royal-dark text-white pt-10 pb-24 sm:pb-10 px-4 sm:px-6 border-t-4 border-[#F97316]">
+    <div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+      <div class="flex items-center gap-2.5">
+        <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="56" height="56" rx="16" fill="#1E40AF" />
+          <path d="M32 14L50 23.5L32 33L14 23.5L32 14Z" fill="#60A5FA" />
+          <path d="M14 23.5L32 33V50L14 40.5V23.5Z" fill="#2563EB" />
+          <path d="M50 23.5L32 33V50L50 40.5V23.5Z" fill="#1D4ED8" />
+          <path d="M35.5 12L21 34H31.5L28 52L43.5 29H33L35.5 12Z" fill="#F97316" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+        <div class="flex items-baseline gap-1.5">
+          <span class="font-extrabold text-2xl tracking-tight text-white">COMBO</span>
+          <span class="font-extrabold text-2xl tracking-tight text-[#F97316]">APP</span>
+          <span class="text-blue-200/80 font-semibold text-sm">(ComboKart)</span>
+        </div>
+      </div>
+
+      <p class="mt-3 text-blue-100 font-bold text-base sm:text-lg">
+        ਚਮਕੌਰ ਸਾਹਿਬ ਦੀ ਆਪਣੀ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ਸਰਵਿਸ
+      </p>
+
+      <a id="footerWhatsappBtn" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="mt-5 btn-glossy inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white font-extrabold text-base px-7 py-3.5 rounded-full shadow-md">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+          <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89z"/>
+        </svg>
+        WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ
+      </a>
+
+      <p class="mt-5 text-sm text-blue-100 font-bold max-w-md">
+        WhatsApp ਨੰਬਰ:
+        <a id="footerWhatsappNumberLink" href="https://wa.me/919478585383" target="_blank" rel="noopener noreferrer" class="text-[#FACC15] hover:underline ml-1">+91 94785 85383</a>
+      </p>
+
+      <div class="mt-4 pt-4 border-t border-white/10 w-full max-w-xl text-xs sm:text-sm text-blue-200/80 font-semibold">
+        © 2026 COMBO APP (ComboKart)
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP QUICK-ORDER BUTTON (Static Fast Paint) -->
+  <a
+    id="floatingWhatsappBtn"
+    href="https://wa.me/919478585383"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ"
+    class="fixed bottom-4 right-4 z-50 btn-glossy inline-flex items-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#15803D] text-white font-extrabold text-sm px-4 py-3 rounded-full shadow-lg border-2 border-white"
+  >
+    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89z"/>
+    </svg>
+    <span class="hidden sm:inline">WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ</span>
+    <span class="sm:hidden">WhatsApp</span>
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = "919478585383";
+
+    function buildWhatsAppUrl(message, customPhone) {
+      const cleaned = customPhone ? String(customPhone).replace(/\D/g, "") : "";
+      if (cleaned.length === 10 && /^[6-9]/.test(cleaned)) {
+        return `https://wa.me/91${cleaned}?text=${encodeURIComponent(message)}`;
+      }
+      if (cleaned.length === 12 && cleaned.startsWith("91")) {
+        return `https://wa.me/${cleaned}?text=${encodeURIComponent(message)}`;
+      }
+      if (customPhone === null) {
+        return `https://wa.me/?text=${encodeURIComponent(message)}`;
+      }
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function encodeShareData(obj) {
+      try {
+        const json = JSON.stringify(obj);
+        const bytes = new TextEncoder().encode(json);
+        let binary = "";
+        bytes.forEach((b) => { binary += String.fromCharCode(b); });
+        return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+      } catch (e) {
+        return "";
+      }
+    }
+
+    function decodeShareData(str) {
+      try {
+        let base64 = str.replace(/-/g, "+").replace(/_/g, "/");
+        while (base64.length % 4) base64 += "=";
+        const binary = atob(base64);
+        const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+        return JSON.parse(new TextDecoder().decode(bytes));
+      } catch (e) {
+        return null;
+      }
+    }
+
+    // Bind static WhatsApp CTA links (WhatsApp only — no tel: links)
+    const defaultWaMsg = "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਨੂੰ COMBO APP (ਚਮਕੌਰ ਸਾਹਿਬ) ਤੋਂ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ਆਰਡਰ ਲਿਖਵਾਉਣਾ ਹੈ।";
+    const defaultWaUrl = buildWhatsAppUrl(defaultWaMsg);
+    document.getElementById("heroWhatsappBtn").href = defaultWaUrl;
+    document.getElementById("heroWhatsappNumberLink").href = defaultWaUrl;
+    document.getElementById("footerWhatsappBtn").href = defaultWaUrl;
+    document.getElementById("footerWhatsappNumberLink").href = defaultWaUrl;
+    document.getElementById("floatingWhatsappBtn").href = defaultWaUrl;
+
+    // Bind 20-min hot food mini photo cards to WhatsApp quick-order
+    document.querySelectorAll("[data-food-item]").forEach((card) => {
+      const foodName = card.dataset.foodItem;
+      const foodMsg = `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਨੂੰ 20 ਮਿੰਟ ਡਿਲੀਵਰੀ ਵਿੱਚ "${foodName}" ਦਾ ਆਰਡਰ ਕਰਨਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਰੇਟ ਤੇ ਸਮਾਂ ਦੱਸੋ!`;
+      card.href = buildWhatsAppUrl(foodMsg);
+    });
+
+    // Bind 2nd-page All-in-One Service cards & quick chips to WhatsApp
+    document.querySelectorAll("[data-service-item]").forEach((el) => {
+      const srvName = el.dataset.serviceItem;
+      const srvMsg = `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਨੂੰ COMBO APP (ਚਮਕੌਰ ਸਾਹਿਬ) ਤੋਂ "${srvName}" ਦੀ ਸਰਵਿਸ / ਆਰਡਰ ਚਾਹੀਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਰੇਟ ਤੇ ਸਮਾਂ ਦੱਸੋ!`;
+      el.href = buildWhatsAppUrl(srvMsg);
+    });
+
+    // Quick Phone Callback Form Logic (Direct WhatsApp Handoff)
+    const callbackForm = document.getElementById("callbackForm");
+    const callbackPhone = document.getElementById("callbackPhone");
+    const callbackFeedback = document.getElementById("callbackFeedback");
+
+    callbackForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const raw = callbackPhone.value.replace(/\D/g, "").slice(0, 10);
+      callbackPhone.value = raw;
+
+      if (!/^[6-9]\d{9}$/.test(raw)) {
+        callbackFeedback.className = "mt-3 text-sm font-bold px-4 py-2.5 rounded-xl bg-red-50 text-red-700 border border-red-200";
+        callbackFeedback.textContent = "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ।";
+        return;
+      }
+
+      const cbMsg = `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੇਰਾ ਮੋਬਾਈਲ ਨੰਬਰ +91 ${raw} ਹੈ। ਕਿਰਪਾ ਕਰਕੇ COMBO APP (ਚਮਕੌਰ ਸਾਹਿਬ) ਤੋਂ ਮੈਨੂੰ ਕਾਲ ਬੈਕ ਕਰੋ।`;
+      callbackFeedback.className = "mt-3 text-sm font-bold px-4 py-3 rounded-xl bg-emerald-50 text-emerald-900 border-2 border-emerald-300 flex flex-col sm:flex-row items-center justify-between gap-2.5";
+      callbackFeedback.innerHTML = `
+        <span>✅ ਤੁਹਾਡਾ ਨੰਬਰ +91 ${raw} ਤਿਆਰ ਹੈ — ਕਾਲ ਬੈਕ ਲਈ ਹਰਾ ਬਟਨ ਦਬਾ ਕੇ WhatsApp 'ਤੇ ਭੇਜੋ!</span>
+        <a href="${buildWhatsAppUrl(cbMsg)}" target="_blank" rel="noopener noreferrer" class="btn-glossy inline-flex items-center justify-center bg-[#16A34A] hover:bg-[#15803D] text-white font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow-sm whitespace-nowrap shrink-0">WhatsApp 'ਤੇ ਭੇਜੋ →</a>
+      `;
+    });
+
+    // Budget Discount Calculator
+    const budgetItems = [
+      { id: "kirana", label: "ਕਿਰਾਨਾ", active: true, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>` },
+      { id: "clothes", label: "ਕੱਪੜੇ", active: false, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M16 4l4 3-2 4-2-1v10H8V10l-2 1-2-4 4-3 4 2 4-2z"/>` },
+      { id: "shoes", label: "ਜੁੱਤੇ", active: false, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M3 16c2-3 5-5 7-8l3 4c3 1 6 1 8 3 1 1 0 3-2 3H5c-2 0-3-1-2-2z"/>` },
+      { id: "manihari", label: "ਮਨਿਹਾਰੀ", active: false, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8L12 3z"/>` },
+      { id: "kites", label: "ਪਤੰਗ", active: false, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 2l8 8-8 12-8-12 8-8zm0 0v20M4 10h16"/>` },
+      { id: "combos", label: "ਕੋਂਬੋ", active: true, icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>` },
+    ];
+
+    const budgetChipsEl = document.getElementById("budgetChips");
+    const budgetInput = document.getElementById("budgetInput");
+    const budgetError = document.getElementById("budgetError");
+    const budgetResult = document.getElementById("budgetResult");
+
+    function renderBudgetChips() {
+      budgetChipsEl.innerHTML = budgetItems
+        .map((item) => {
+          const activeClasses = item.active
+            ? "bg-gradient-to-r from-[#1E40AF] to-[#2563EB] text-white border-royal shadow-sm"
+            : "bg-slate-50 text-slate-700 border-slate-200";
+          return `
+            <button type="button" data-chip-id="${item.id}" class="btn-glossy flex items-center justify-center gap-2 px-3 py-3 rounded-2xl border-2 font-bold text-sm sm:text-base ${activeClasses}">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">${item.icon}</svg>
+              <span>${item.label}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      budgetChipsEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = budgetItems.find((i) => i.id === btn.dataset.chipId);
+          if (!target) return;
+          const activeCount = budgetItems.filter((i) => i.active).length;
+          if (target.active && activeCount === 1) return;
+          target.active = !target.active;
+          renderBudgetChips();
+        });
+      });
+    }
+    renderBudgetChips();
+
+    document.querySelectorAll(".quick-budget-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = Number(btn.dataset.quickBudget);
+        budgetInput.value = val;
+        document.querySelectorAll(".quick-budget-btn").forEach((b) => {
+          const isMatch = Number(b.dataset.quickBudget) === val;
+          b.className = isMatch
+            ? "quick-budget-btn flex-1 sm:flex-none px-4 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-royal text-white border-2 border-royal shadow-sm"
+            : "quick-budget-btn flex-1 sm:flex-none px-4 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-blue-50 text-royal border-2 border-blue-100";
+        });
+      });
+    });
+
+    document.getElementById("calculateBtn").addEventListener("click", () => {
+      const budget = Math.floor(Number(budgetInput.value));
+      if (!budget || budget < 100) {
+        budgetError.textContent = "ਕਿਰਪਾ ਕਰਕੇ ਘੱਟੋ-ਘੱਟ ₹100 ਦਾ ਬਜਟ ਲਿਖੋ।";
+        budgetError.classList.remove("hidden");
+        budgetResult.classList.add("hidden");
+        return;
+      }
+      budgetError.classList.add("hidden");
+
+      const selectedLabels = budgetItems.filter((i) => i.active).map((i) => i.label);
+      let discountPct = 15;
+      if (budget >= 3000) discountPct = 38;
+      else if (budget >= 1500) discountPct = 30;
+      else if (budget >= 750) discountPct = 22;
+
+      if (selectedLabels.length >= 2) discountPct = Math.min(45, discountPct + 5);
+
+      const estimatedMrp = Math.round(budget / (1 - discountPct / 100));
+      const savings = estimatedMrp - budget;
+
+      document.getElementById("resDiscountBadge").textContent = `${discountPct}% ਤੱਕ ਅੰਦਾਜ਼ਨ ਛੋਟ`;
+      document.getElementById("resItems").textContent = selectedLabels.join(", ");
+      document.getElementById("resBudget").textContent = `₹${budget.toLocaleString("en-IN")}`;
+      document.getElementById("resSavings").textContent = `₹${savings.toLocaleString("en-IN")}`;
+      document.getElementById("resMrp").textContent = `₹${estimatedMrp.toLocaleString("en-IN")}`;
+
+      const offerMsg = `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਨੂੰ COMBO APP (ਚਮਕੌਰ ਸਾਹਿਬ) ਤੋਂ ਮੇਰੇ ਬਜਟ ਮੁਤਾਬਕ ਆਫ਼ਰ ਚਾਹੀਦਾ ਹੈ:\n• ਸਮਾਨ: ${selectedLabels.join(", ")}\n• ਬਜਟ: ₹${budget}\n• ਅੰਦਾਜ਼ਨ ਛੋਟ: ${discountPct}% (ਬੱਚਤ ₹${savings})\nਕਿਰਪਾ ਕਰਕੇ ਵਧੀਆ ਕੋਂਬੋ ਭੇਜੋ!`;
+      document.getElementById("resWhatsappBtn").href = buildWhatsAppUrl(offerMsg);
+
+      budgetResult.classList.remove("hidden");
+    });
+
+    // Monthly Bulk Kirana List & Shopkeeper Confirmation
+    const MK_STORAGE_KEY = "combo_app_monthly_kirana_v1";
+
+    const quickStaplesData = [
+      { title: "ਆਟਾ (ਚੱਕੀ / ਬ੍ਰੈਂਡ)", qty: "10 ਕਿਲੋ", sampleRate: 380 },
+      { title: "ਬਾਸਮਤੀ ਚੌਲ", qty: "5 ਕਿਲੋ", sampleRate: 450 },
+      { title: "ਖੰਡ", qty: "5 ਕਿਲੋ", sampleRate: 215 },
+      { title: "ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ", qty: "2 ਲੀਟਰ", sampleRate: 320 },
+      { title: "ਰਿਫ਼ਾਇੰਡ ਤੇਲ", qty: "2 ਲੀਟਰ", sampleRate: 260 },
+      { title: "ਦੇਸੀ ਘਿਓ", qty: "1 ਕਿਲੋ", sampleRate: 580 },
+      { title: "ਮੂੰਗੀ / ਮਸਰ ਦਾਲ", qty: "2 ਕਿਲੋ", sampleRate: 220 },
+      { title: "ਚਾਹ ਪੱਤੀ", qty: "500 ਗ੍ਰਾਮ", sampleRate: 210 },
+      { title: "ਲੂਣ (ਟੋਟਾ/ਆਇਓਡੀਨ)", qty: "2 ਪੈਕ", sampleRate: 56 },
+      { title: "ਕੱਪੜੇ ਧੋਣ ਵਾਲਾ ਸਰਫ਼", qty: "2 ਕਿਲੋ", sampleRate: 240 },
+      { title: "ਨਹਾਉਣ ਵਾਲੇ ਸਾਬਣ", qty: "4 ਨਗ", sampleRate: 140 },
+      { title: "ਮਸਾਲਾ ਪੈਕ (ਹਲਦੀ/ਮਿਰਚ/ਜੀਰਾ)", qty: "1 ਸੈੱਟ", sampleRate: 195 },
+    ];
+
+    function createOrderId() {
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      return `CB-${rand}`;
+    }
+
+    function getDefaultMkState() {
+      return {
+        orderId: createOrderId(),
+        customerName: "",
+        customerPhone: "",
+        customerAddress: "ਚਮਕੌਰ ਸਾਹਿਬ",
+        customerNote: "",
+        discount: 0,
+        deliveryCharge: 0,
+        items: [
+          { id: 1, title: "ਆਟਾ (ਚੱਕੀ / ਬ੍ਰੈਂਡ)", qty: "10 ਕਿਲੋ", rate: 380, available: true, note: "" },
+          { id: 2, title: "ਬਾਸਮਤੀ ਚੌਲ", qty: "5 ਕਿਲੋ", rate: 450, available: true, note: "" },
+          { id: 3, title: "ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ", qty: "2 ਲੀਟਰ", rate: 320, available: true, note: "" },
+        ],
+        nextId: 4,
+      };
+    }
+
+    function loadMkState() {
+      try {
+        const raw = localStorage.getItem(MK_STORAGE_KEY);
+        if (!raw) return getDefaultMkState();
+        const parsed = JSON.parse(raw);
+        if (!parsed || !Array.isArray(parsed.items)) return getDefaultMkState();
+        return parsed;
+      } catch (e) {
+        return getDefaultMkState();
+      }
+    }
+
+    function saveMkState() {
+      try {
+        localStorage.setItem(MK_STORAGE_KEY, JSON.stringify(mkState));
+      } catch (e) {}
+    }
+
+    let mkState = loadMkState();
+    let mkConfirmSnapshot = null;
+
+    const mkToast = document.getElementById("mkToast");
+    let mkToastTimer = null;
+    function showMkToast(message, type = "info") {
+      clearTimeout(mkToastTimer);
+      const colors = {
+        success: "bg-emerald-50 border-emerald-300 text-emerald-800",
+        error: "bg-red-50 border-red-300 text-red-700",
+        info: "bg-blue-50 border-blue-200 text-royal",
+      };
+      mkToast.className = `mx-4 sm:mx-6 mt-4 rounded-xl px-4 py-3 text-sm font-bold border ${colors[type] || colors.info}`;
+      mkToast.textContent = message;
+      mkToastTimer = setTimeout(() => {
+        mkToast.classList.add("hidden");
+      }, 3200);
+    }
+
+    const mkTabCustomer = document.getElementById("mkTabCustomer");
+    const mkTabShopkeeper = document.getElementById("mkTabShopkeeper");
+    const mkTabConfirm = document.getElementById("mkTabConfirm");
+    const mkPanelCustomer = document.getElementById("mkPanelCustomer");
+    const mkPanelShopkeeper = document.getElementById("mkPanelShopkeeper");
+    const mkPanelConfirm = document.getElementById("mkPanelConfirm");
+
+    function switchMkTab(tab) {
+      const inactiveCls = "mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-white text-slate-700 border border-slate-200";
+      mkTabCustomer.className = tab === "customer" ? "mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-royal text-white shadow-sm" : inactiveCls;
+      mkTabShopkeeper.className = tab === "shopkeeper" ? "mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-brandOrange text-white shadow-sm" : inactiveCls;
+      mkTabConfirm.className = tab === "confirm" ? "mk-tab-btn px-2 sm:px-4 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-sm md:text-base bg-emerald-600 text-white shadow-sm" : inactiveCls;
+
+      mkPanelCustomer.classList.toggle("hidden", tab !== "customer");
+      mkPanelShopkeeper.classList.toggle("hidden", tab !== "shopkeeper");
+      mkPanelConfirm.classList.toggle("hidden", tab !== "confirm");
+
+      if (tab === "customer") renderMkCustomer();
+      if (tab === "shopkeeper") renderMkShopkeeper();
+      if (tab === "confirm") renderMkConfirmView(mkConfirmSnapshot || mkState);
+    }
+
+    mkTabCustomer.addEventListener("click", () => { mkConfirmSnapshot = null; switchMkTab("customer"); });
+    mkTabShopkeeper.addEventListener("click", () => { mkConfirmSnapshot = null; switchMkTab("shopkeeper"); });
+    mkTabConfirm.addEventListener("click", () => switchMkTab("confirm"));
+
+    document.getElementById("mkPaperSlipWaBtn").href = buildWhatsAppUrl(
+      "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ ਆਪਣੇ ਮਹੀਨੇ ਦੇ ਕਿਰਾਨੇ ਦੀ ਕਾਗਜ਼ ਵਾਲੀ ਪਰਚੀ ਦੀ ਫ਼ੋਟੋ ਭੇਜ ਰਿਹਾ ਹਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਰੇਟ ਲਾ ਕੇ ਵਾਪਸ ਲਿਸਟ ਭੇਜ ਦੇਣਾ।"
+    );
+
+    const mkQuickStaplesEl = document.getElementById("mkQuickStaples");
+    function renderQuickStaples() {
+      mkQuickStaplesEl.innerHTML = quickStaplesData
+        .map(
+          (item, idx) => `
+          <button type="button" data-staple-idx="${idx}" class="px-3 py-1.5 rounded-full bg-white border-2 border-emerald-200 text-emerald-900 font-bold text-xs sm:text-sm shadow-sm">
+            + ${escapeHtml(item.title)} (${escapeHtml(item.qty)})
+          </button>
+        `
+        )
+        .join("");
+
+      mkQuickStaplesEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = quickStaplesData[Number(btn.dataset.stapleIdx)];
+          if (!item) return;
+          mkState.items.push({
+            id: mkState.nextId++,
+            title: item.title,
+            qty: item.qty,
+            rate: item.sampleRate,
+            available: true,
+            note: "",
+          });
+          saveMkState();
+          renderMkCustomer();
+          showMkToast(`"${item.title}" ਪਰਚੀ ਵਿੱਚ ਜੋੜ ਦਿੱਤਾ ਗਿਆ।`, "success");
+        });
+      });
+    }
+    renderQuickStaples();
+
+    const mkCustomName = document.getElementById("mkCustomName");
+    const mkCustomQty = document.getElementById("mkCustomQty");
+    document.getElementById("mkAddCustomBtn").addEventListener("click", () => {
+      const name = mkCustomName.value.trim();
+      const qty = mkCustomQty.value.trim() || "1 ਪੈਕ";
+      if (!name) {
+        showMkToast("ਕਿਰਪਾ ਕਰਕੇ ਸਮਾਨ ਦਾ ਨਾਮ ਲਿਖੋ।", "error");
+        mkCustomName.focus();
+        return;
+      }
+      mkState.items.push({
+        id: mkState.nextId++,
+        title: name,
+        qty,
+        rate: 0,
+        available: true,
+        note: "",
+      });
+      mkCustomName.value = "";
+      mkCustomQty.value = "";
+      saveMkState();
+      renderMkCustomer();
+      showMkToast(`"${name}" ਪਰਚੀ ਵਿੱਚ ਜੋੜ ਦਿੱਤਾ ਗਿਆ।`, "success");
+    });
+
+    const mkCustName = document.getElementById("mkCustName");
+    const mkCustPhone = document.getElementById("mkCustPhone");
+    const mkCustAddress = document.getElementById("mkCustAddress");
+    const mkCustNote = document.getElementById("mkCustNote");
+
+    function syncCustomerInputsFromState() {
+      mkCustName.value = mkState.customerName;
+      mkCustPhone.value = mkState.customerPhone;
+      mkCustAddress.value = mkState.customerAddress;
+      mkCustNote.value = mkState.customerNote;
+    }
+
+    [
+      [mkCustName, "customerName"],
+      [mkCustPhone, "customerPhone"],
+      [mkCustAddress, "customerAddress"],
+      [mkCustNote, "customerNote"],
+    ].forEach(([el, key]) => {
+      el.addEventListener("input", () => {
+        if (key === "customerPhone") el.value = el.value.replace(/\D/g, "").slice(0, 10);
+        mkState[key] = el.value.trim();
+        saveMkState();
+        updateCustomerSendWaLink();
+      });
+    });
+
+    document.getElementById("mkClearListBtn").addEventListener("click", () => {
+      if (mkState.items.length === 0) return;
+      mkState.items = [];
+      mkState.orderId = createOrderId();
+      saveMkState();
+      renderMkCustomer();
+      showMkToast("ਪਰਚੀ ਖ਼ਾਲੀ ਕਰ ਦਿੱਤੀ ਗਈ। ਹੁਣ ਨਵਾਂ ਸਮਾਨ ਜੋੜੋ।", "info");
+    });
+
+    document.getElementById("mkOpenInShopkeeperBtn").addEventListener("click", () => {
+      if (mkState.items.length === 0) {
+        showMkToast("ਪਹਿਲਾਂ ਪਰਚੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ 1 ਸਮਾਨ ਜੋੜੋ।", "error");
+        return;
+      }
+      mkConfirmSnapshot = null;
+      switchMkTab("shopkeeper");
+    });
+
+    function buildCustomerToShopMessage() {
+      const lines = mkState.items.map((it, i) => `${i + 1}. ${it.title} - ${it.qty}`);
+      return [
+        `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ COMBO APP!`,
+        `ਮੇਰੀ ਮਹੀਨੇ ਦੀ ਇਕੱਠੀ ਕਿਰਾਨਾ ਪਰਚੀ (${mkState.orderId}):`,
+        ``,
+        lines.length ? lines.join("\n") : "(ਕੋਈ ਸਮਾਨ ਨਹੀਂ)",
+        ``,
+        `👤 ਨਾਮ: ${mkState.customerName || "ਲਿਖਿਆ ਨਹੀਂ"}`,
+        `📞 ਫ਼ੋਨ: ${mkState.customerPhone || "ਲਿਖਿਆ ਨਹੀਂ"}`,
+        `📍 ਪਤਾ: ${mkState.customerAddress || "ਚਮਕੌਰ ਸਾਹਿਬ"}`,
+        mkState.customerNote ? `📝 ਨੋਟ: ${mkState.customerNote}` : "",
+        ``,
+        `ਕਿਰਪਾ ਕਰਕੇ ਇਨ੍ਹਾਂ ਸੌਦਿਆਂ ਦੇ ਰੇਟ ਲਾ ਕੇ ਪੱਕੀ ਲਿਸਟ ਵਾਪਸ ਭੇਜੋ ਤਾਂ ਜੋ ਮੈਂ ਕਨਫਰਮ ਕਰ ਸਕਾਂ।`,
+      ]
+        .filter((l, i, arr) => !(l === "" && arr[i - 1] === ""))
+        .join("\n");
+    }
+
+    function updateCustomerSendWaLink() {
+      document.getElementById("mkSendToShopWaBtn").href = buildWhatsAppUrl(buildCustomerToShopMessage());
+    }
+
+    function renderMkCustomer() {
+      syncCustomerInputsFromState();
+      const listEl = document.getElementById("mkCustomerList");
+      document.getElementById("mkItemCount").textContent = mkState.items.length;
+
+      if (mkState.items.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-8 px-4 rounded-2xl border-2 border-dashed border-slate-200 text-slate-500 font-bold text-sm">
+            ਅਜੇ ਪਰਚੀ ਖ਼ਾਲੀ ਹੈ। ਉੱਪਰ ਦਿੱਤੇ ਬਟਨਾਂ ਤੋਂ ਸਮਾਨ ਜੋੜੋ ਜਾਂ ਖੁਦ ਲਿਖੋ!
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = mkState.items
+          .map(
+            (it, idx) => `
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2 bg-slate-50 rounded-2xl px-3.5 py-2.5 border border-slate-200">
+              <div class="flex items-center gap-2.5 flex-1 min-w-0">
+                <span class="w-7 h-7 rounded-lg bg-blue-100 text-royal font-extrabold text-xs flex items-center justify-center shrink-0">${idx + 1}</span>
+                <span class="font-extrabold text-royal-dark text-sm sm:text-base truncate">${escapeHtml(it.title)}</span>
+              </div>
+              <div class="flex items-center gap-2 sm:w-56">
+                <input type="text" data-cust-qty-id="${it.id}" value="${escapeHtml(it.qty)}" aria-label="ਮਾਤਰਾ" class="flex-1 min-w-0 px-3 py-1.5 rounded-xl bg-white border border-slate-300 font-bold text-sm text-slate-800 outline-none focus:border-royal" />
+                <button type="button" data-cust-del-id="${it.id}" aria-label="ਹਟਾਓ" class="px-2.5 py-1.5 rounded-xl bg-red-50 text-red-600 font-extrabold text-xs shrink-0">
+                  ਹਟਾਓ
+                </button>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+
+        listEl.querySelectorAll("[data-cust-qty-id]").forEach((input) => {
+          input.addEventListener("input", () => {
+            const target = mkState.items.find((x) => x.id === Number(input.dataset.custQtyId));
+            if (target) {
+              target.qty = input.value;
+              saveMkState();
+              updateCustomerSendWaLink();
+            }
+          });
+        });
+
+        listEl.querySelectorAll("[data-cust-del-id]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mkState.items = mkState.items.filter((x) => x.id !== Number(btn.dataset.custDelId));
+            saveMkState();
+            renderMkCustomer();
+          });
+        });
+      }
+
+      updateCustomerSendWaLink();
+    }
+
+    const mkShopCustPhoneInput = document.getElementById("mkShopCustPhoneInput");
+    const mkShopDiscount = document.getElementById("mkShopDiscount");
+    const mkShopDelivery = document.getElementById("mkShopDelivery");
+
+    mkShopCustPhoneInput.addEventListener("input", () => {
+      mkShopCustPhoneInput.value = mkShopCustPhoneInput.value.replace(/\D/g, "").slice(0, 10);
+      mkState.customerPhone = mkShopCustPhoneInput.value;
+      saveMkState();
+      updateShopkeeperTotalsAndLinks();
+    });
+
+    mkShopDiscount.addEventListener("input", () => {
+      mkState.discount = Math.max(0, Number(mkShopDiscount.value) || 0);
+      saveMkState();
+      updateShopkeeperTotalsAndLinks();
+    });
+
+    mkShopDelivery.addEventListener("input", () => {
+      mkState.deliveryCharge = Math.max(0, Number(mkShopDelivery.value) || 0);
+      saveMkState();
+      updateShopkeeperTotalsAndLinks();
+    });
+
+    document.getElementById("mkParsePasteBtn").addEventListener("click", () => {
+      const text = document.getElementById("mkPasteBox").value;
+      const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      if (!lines.length) {
+        showMkToast("ਪਹਿਲਾਂ WhatsApp ਵਾਲੀ ਲਿਸਟ ਪੇਸਟ ਕਰੋ।", "error");
+        return;
+      }
+      const parsedItems = [];
+      lines.forEach((raw) => {
+        if (/ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ|ਆਰਡਰ|ਨਾਮ:|ਫ਼ੋਨ:|ਪਤਾ:|ਕਿਰਪਾ ਕਰਕੇ|ਮਹੀਨੇ ਦੀ/.test(raw)) return;
+        const cleaned = raw.replace(/^(\d+[\.\)\-]\s*|[•\-\*]\s*)/, "").trim();
+        if (!cleaned) return;
+        const parts = cleaned.split(/\s*[-–:]\s*/);
+        const title = parts[0].trim();
+        const qty = parts.slice(1).join(" - ").trim() || "1 ਪੈਕ";
+        parsedItems.push({
+          id: mkState.nextId++,
+          title,
+          qty,
+          rate: 0,
+          available: true,
+          note: "",
+        });
+      });
+
+      if (!parsedItems.length) {
+        showMkToast("ਲਿਸਟ ਵਿੱਚ ਸਮਾਨ ਦੀਆਂ ਲਾਈਨਾਂ ਨਹੀਂ ਮਿਲੀਆਂ।", "error");
+        return;
+      }
+      mkState.items = parsedItems;
+      mkState.orderId = createOrderId();
+      saveMkState();
+      renderMkShopkeeper();
+      showMkToast(`${parsedItems.length} ਸਮਾਨ ਲਿਸਟ ਵਿੱਚ ਭਰ ਦਿੱਤੇ ਗਏ! ਹੁਣ ਰੇਟ ਪਾਓ।`, "success");
+    });
+
+    document.getElementById("mkShopAddBtn").addEventListener("click", () => {
+      const name = document.getElementById("mkShopAddName").value.trim();
+      const qty = document.getElementById("mkShopAddQty").value.trim() || "1 ਪੈਕ";
+      const rate = Math.max(0, Number(document.getElementById("mkShopAddRate").value) || 0);
+      if (!name) {
+        showMkToast("ਸਮਾਨ ਦਾ ਨਾਮ ਲਿਖੋ।", "error");
+        return;
+      }
+      mkState.items.push({
+        id: mkState.nextId++,
+        title: name,
+        qty,
+        rate,
+        available: true,
+        note: "",
+      });
+      document.getElementById("mkShopAddName").value = "";
+      document.getElementById("mkShopAddQty").value = "";
+      document.getElementById("mkShopAddRate").value = "";
+      saveMkState();
+      renderMkShopkeeper();
+    });
+
+    function computeBillSummary(bill) {
+      let subtotal = 0;
+      let availCount = 0;
+      bill.items.forEach((it) => {
+        if (it.available) {
+          availCount++;
+          subtotal += Math.max(0, Number(it.rate) || 0);
+        }
+      });
+      const discount = Math.max(0, Number(bill.discount) || 0);
+      const delivery = Math.max(0, Number(bill.deliveryCharge) || 0);
+      const finalTotal = Math.max(0, subtotal - discount + delivery);
+      return { subtotal, discount, delivery, finalTotal, availCount, totalCount: bill.items.length };
+    }
+
+    function buildSharePayload(bill) {
+      return {
+        id: bill.orderId,
+        n: bill.customerName,
+        p: bill.customerPhone,
+        a: bill.customerAddress,
+        nt: bill.customerNote,
+        d: Number(bill.discount) || 0,
+        dc: Number(bill.deliveryCharge) || 0,
+        it: bill.items.map((x) => ({
+          t: x.title,
+          q: x.qty,
+          r: Math.max(0, Number(x.rate) || 0),
+          ok: x.available ? 1 : 0,
+          m: x.note || "",
+        })),
+      };
+    }
+
+    function inflateSharePayload(data) {
+      if (!data || !Array.isArray(data.it)) return null;
+      return {
+        orderId: data.id || "CB-1001",
+        customerName: data.n || "",
+        customerPhone: data.p || "",
+        customerAddress: data.a || "ਚਮਕੌਰ ਸਾਹਿਬ",
+        customerNote: data.nt || "",
+        discount: Number(data.d) || 0,
+        deliveryCharge: Number(data.dc) || 0,
+        items: data.it.map((x, idx) => ({
+          id: idx + 1,
+          title: x.t || "ਸਮਾਨ",
+          qty: x.q || "",
+          rate: Number(x.r) || 0,
+          available: x.ok !== 0,
+          note: x.m || "",
+        })),
+      };
+    }
+
+    function getConfirmLinkUrl(bill) {
+      const token = encodeShareData(buildSharePayload(bill));
+      if (!token) return "";
+      if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+        const base = window.location.href.split("#")[0];
+        return `${base}#confirm=${token}`;
+      }
+      return "";
+    }
+
+    function buildShopToCustomerMessage(bill) {
+      const s = computeBillSummary(bill);
+      const lines = bill.items.map((it, i) => {
+        if (!it.available) return `${i + 1}. ❌ ${it.title} (${it.qty}) — ਉਪਲਬਧ ਨਹੀਂ`;
+        const extra = it.note ? ` [${it.note}]` : "";
+        return `${i + 1}. ✅ ${it.title} (${it.qty})${extra} — ₹${Math.max(0, Number(it.rate) || 0)}`;
+      });
+
+      const confirmLink = getConfirmLinkUrl(bill);
+
+      return [
+        `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ${bill.customerName || "ਜੀ"}!`,
+        `COMBO APP ਵੱਲੋਂ ਤੁਹਾਡੀ ਮਹੀਨਾਵਾਰ ਕਿਰਾਨਾ ਪਰਚੀ (${bill.orderId}) ਦੇ ਰੇਟ ਤਿਆਰ ਹਨ:`,
+        ``,
+        lines.join("\n"),
+        ``,
+        `ਸਮਾਨ ਦਾ ਜੋੜ: ₹${s.subtotal}`,
+        s.discount > 0 ? `ਛੋਟ (Discount): -₹${s.discount}` : "",
+        `ਡਿਲੀਵਰੀ: ${s.delivery > 0 ? "₹" + s.delivery : "ਫ਼੍ਰੀ (₹0)"}`,
+        `💰 ਪੱਕਾ ਕੁੱਲ ਬਿੱਲ: ₹${s.finalTotal}`,
+        ``,
+        confirmLink
+          ? `✅ ਆਪਣੇ ਸੌਦੇ ਤੇ ਰੇਟ ਚੈੱਕ ਕਰਕੇ ਇਸ ਲਿੰਕ ਤੋਂ ਪੱਕੇ ਕਰੋ:\n${confirmLink}`
+          : `✅ ਕਿਰਪਾ ਕਰਕੇ ਰਿਪਲਾਈ ਕਰਕੇ ਪੱਕਾ ਕਰੋ: "ਹਾਂ, ਸਾਰੇ ਸੌਦੇ ਸਹੀ ਹਨ" ਜਾਂ ਜੋ ਬਦਲਾਅ ਕਰਨਾ ਹੋਵੇ ਉਹ ਲਿਖ ਕੇ ਭੇਜੋ।`,
+      ]
+        .filter((l, i, arr) => !(l === "" && arr[i - 1] === ""))
+        .join("\n");
+    }
+
+    function updateShopkeeperTotalsAndLinks() {
+      const s = computeBillSummary(mkState);
+      document.getElementById("mkShopSubtotal").textContent = `₹${s.subtotal.toLocaleString("en-IN")}`;
+      document.getElementById("mkShopFinalTotal").textContent = `₹${s.finalTotal.toLocaleString("en-IN")}`;
+
+      const msg = buildShopToCustomerMessage(mkState);
+      const targetPhone = mkState.customerPhone && mkState.customerPhone.length === 10 ? mkState.customerPhone : null;
+      document.getElementById("mkSendBackToCustWaBtn").href = buildWhatsAppUrl(msg, targetPhone);
+    }
+
+    function renderMkShopkeeper() {
+      document.getElementById("mkShopOrderId").textContent = `ਆਰਡਰ #${mkState.orderId}`;
+      document.getElementById("mkShopCustInfo").textContent =
+        `ਗ੍ਰਾਹਕ: ${mkState.customerName || "ਨਾਮ ਨਹੀਂ ਲਿਖਿਆ"} • ਪਤਾ: ${mkState.customerAddress || "ਚਮਕੌਰ ਸਾਹਿਬ"}`;
+      mkShopCustPhoneInput.value = mkState.customerPhone;
+      mkShopDiscount.value = mkState.discount || 0;
+      mkShopDelivery.value = mkState.deliveryCharge || 0;
+
+      const rowsEl = document.getElementById("mkShopRows");
+      if (mkState.items.length === 0) {
+        rowsEl.innerHTML = `
+          <div class="text-center py-6 px-4 rounded-2xl border-2 border-dashed border-slate-200 text-slate-500 font-bold text-sm">
+            ਕੋਈ ਸਮਾਨ ਨਹੀਂ ਹੈ। ਪਹਿਲਾਂ ਗ੍ਰਾਹਕ ਪਰਚੀ ਭਰੋ ਜਾਂ WhatsApp ਲਿਸਟ ਪੇਸਟ ਕਰੋ।
+          </div>
+        `;
+      } else {
+        rowsEl.innerHTML = mkState.items
+          .map(
+            (it, idx) => `
+            <div class="rounded-2xl p-3 sm:p-3.5 border-2 ${it.available ? "bg-white border-slate-200" : "bg-red-50/60 border-red-200 opacity-85"}">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <label class="flex items-center gap-2.5 cursor-pointer flex-1 min-w-0">
+                  <input type="checkbox" data-shop-avail-id="${it.id}" ${it.available ? "checked" : ""} class="w-5 h-5 accent-emerald-600 rounded shrink-0" />
+                  <div class="min-w-0">
+                    <div class="font-extrabold text-sm sm:text-base ${it.available ? "text-royal-dark" : "text-red-700 line-through"} truncate">
+                      ${idx + 1}. ${escapeHtml(it.title)}
+                    </div>
+                    <div class="text-[11px] font-bold ${it.available ? "text-emerald-700" : "text-red-600"}">
+                      ${it.available ? "ਸਟਾਕ ਵਿੱਚ ਹੈ (ਮਿਲ ਜਾਵੇਗਾ)" : "ਉਪਲਬਧ ਨਹੀਂ (ਬਿੱਲ ਵਿੱਚੋਂ ਹਟਾਇਆ)"}
+                    </div>
+                  </div>
+                </label>
+
+                <button type="button" data-shop-del-id="${it.id}" class="self-end sm:self-center text-xs font-bold text-red-600 hover:underline px-2 py-1">
+                  ਹਟਾਓ
+                </button>
+              </div>
+
+              <div class="mt-2.5 grid grid-cols-12 gap-2">
+                <div class="col-span-5 sm:col-span-4">
+                  <label class="block text-[10px] font-bold text-slate-500 mb-0.5">ਮਾਤਰਾ</label>
+                  <input type="text" data-shop-qty-id="${it.id}" value="${escapeHtml(it.qty)}" class="w-full px-2.5 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold text-sm outline-none focus:border-brandOrange" />
+                </div>
+                <div class="col-span-4 sm:col-span-5">
+                  <label class="block text-[10px] font-bold text-slate-500 mb-0.5">ਬ੍ਰੈਂਡ / ਨੋਟ</label>
+                  <input type="text" data-shop-note-id="${it.id}" value="${escapeHtml(it.note || "")}" placeholder="ਜਿਵੇਂ: ਵਧੀਆ / ਪੈਕ" class="w-full px-2.5 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold text-sm outline-none focus:border-brandOrange" />
+                </div>
+                <div class="col-span-3 sm:col-span-3">
+                  <label class="block text-[10px] font-bold text-slate-500 mb-0.5">ਰੇਟ (₹)</label>
+                  <input type="number" inputmode="numeric" min="0" data-shop-rate-id="${it.id}" value="${it.rate ? Number(it.rate) : ""}" placeholder="0" ${it.available ? "" : "disabled"} class="w-full px-2.5 py-2 rounded-xl bg-emerald-50 border-2 border-emerald-200 font-extrabold text-sm sm:text-base text-emerald-900 outline-none focus:border-emerald-600 disabled:bg-slate-100 disabled:text-slate-400" />
+                </div>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+
+        rowsEl.querySelectorAll("[data-shop-avail-id]").forEach((chk) => {
+          chk.addEventListener("change", () => {
+            const target = mkState.items.find((x) => x.id === Number(chk.dataset.shopAvailId));
+            if (target) {
+              target.available = chk.checked;
+              saveMkState();
+              renderMkShopkeeper();
+            }
+          });
+        });
+
+        rowsEl.querySelectorAll("[data-shop-qty-id]").forEach((inp) => {
+          inp.addEventListener("input", () => {
+            const target = mkState.items.find((x) => x.id === Number(inp.dataset.shopQtyId));
+            if (target) {
+              target.qty = inp.value;
+              saveMkState();
+              updateShopkeeperTotalsAndLinks();
+            }
+          });
+        });
+
+        rowsEl.querySelectorAll("[data-shop-note-id]").forEach((inp) => {
+          inp.addEventListener("input", () => {
+            const target = mkState.items.find((x) => x.id === Number(inp.dataset.shopNoteId));
+            if (target) {
+              target.note = inp.value;
+              saveMkState();
+              updateShopkeeperTotalsAndLinks();
+            }
+          });
+        });
+
+        rowsEl.querySelectorAll("[data-shop-rate-id]").forEach((inp) => {
+          inp.addEventListener("input", () => {
+            const target = mkState.items.find((x) => x.id === Number(inp.dataset.shopRateId));
+            if (target) {
+              target.rate = Math.max(0, Number(inp.value) || 0);
+              saveMkState();
+              updateShopkeeperTotalsAndLinks();
+            }
+          });
+        });
+
+        rowsEl.querySelectorAll("[data-shop-del-id]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mkState.items = mkState.items.filter((x) => x.id !== Number(btn.dataset.shopDelId));
+            saveMkState();
+            renderMkShopkeeper();
+          });
+        });
+      }
+
+      updateShopkeeperTotalsAndLinks();
+    }
+
+    document.getElementById("mkPreviewConfirmBtn").addEventListener("click", () => {
+      mkConfirmSnapshot = null;
+      switchMkTab("confirm");
+    });
+
+    document.getElementById("mkCopyConfirmLinkBtn").addEventListener("click", async () => {
+      const link = getConfirmLinkUrl(mkState);
+      if (!link) {
+        showMkToast("ਲਿੰਕ ਤਿਆਰ ਕਰਨ ਲਈ ਸਾਈਟ live URL 'ਤੇ ਖੋਲ੍ਹੋ — ਅਜੇ ਤੁਸੀਂ 'ਗ੍ਰਾਹਕ ਵਾਲੀ ਪੁਸ਼ਟੀ ਸਕ੍ਰੀਨ' ਦੇਖ ਸਕਦੇ ਹੋ।", "info");
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(link);
+        showMkToast("✅ ਪੁਸ਼ਟੀ ਲਿੰਕ ਕਾਪੀ ਹੋ ਗਿਆ! ਗ੍ਰਾਹਕ ਨੂੰ WhatsApp 'ਤੇ ਭੇਜ ਸਕਦੇ ਹੋ।", "success");
+      } catch (e) {
+        showMkToast("ਕਾਪੀ ਨਹੀਂ ਹੋਇਆ — WhatsApp ਬਟਨ ਵਰਤੋ।", "error");
+      }
+    });
+
+    const mkConfirmContent = document.getElementById("mkConfirmContent");
+    const mkConfirmBanner = document.getElementById("mkConfirmBanner");
+    const mkConfirmNoteWrap = document.getElementById("mkConfirmNoteWrap");
+    const mkConfirmChangeNote = document.getElementById("mkConfirmChangeNote");
+    const mkConfirmSendChangeBtn = document.getElementById("mkConfirmSendChangeBtn");
+
+    function renderMkConfirmView(bill) {
+      mkConfirmBanner.classList.add("hidden");
+      mkConfirmNoteWrap.classList.add("hidden");
+
+      const s = computeBillSummary(bill);
+      const itemRows = bill.items
+        .map((it, idx) => {
+          if (!it.available) {
+            return `
+              <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-red-50 border border-red-200 text-sm">
+                <div>
+                  <div class="font-bold text-red-700 line-through">${idx + 1}. ${escapeHtml(it.title)} (${escapeHtml(it.qty)})</div>
+                  <div class="text-[11px] font-extrabold text-red-600">ਦੁਕਾਨਦਾਰ ਕੋਲ ਅਜੇ ਉਪਲਬਧ ਨਹੀਂ</div>
+                </div>
+                <span class="font-extrabold text-red-500 text-xs shrink-0">ਬਾਹਰ</span>
+              </div>
+            `;
+          }
+          return `
+            <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-emerald-100 shadow-sm text-sm sm:text-base">
+              <div class="min-w-0">
+                <div class="font-extrabold text-royal-dark">${idx + 1}. ${escapeHtml(it.title)}</div>
+                <div class="text-xs font-bold text-slate-500">
+                  ${escapeHtml(it.qty)}${it.note ? " • " + escapeHtml(it.note) : ""}
+                </div>
+              </div>
+              <div class="font-extrabold text-emerald-700 shrink-0">₹${Math.max(0, Number(it.rate) || 0).toLocaleString("en-IN")}</div>
+            </div>
+          `;
+        })
+        .join("");
+
+      const confirmWaMsg = [
+        `✅ ਹਾਂ, ਸਾਰੇ ਸੌਦੇ ਤੇ ਰੇਟ ਸਹੀ ਹਨ!`,
+        `ਆਰਡਰ ਨੰਬਰ: ${bill.orderId}`,
+        `ਗ੍ਰਾਹਕ: ${bill.customerName || "ਗ੍ਰਾਹਕ"}`,
+        `ਪਤਾ: ${bill.customerAddress || "ਚਮਕੌਰ ਸਾਹਿਬ"}`,
+        `ਕੁੱਲ ਮਿਲਣ ਵਾਲੇ ਸਮਾਨ: ${s.availCount} / ${s.totalCount}`,
+        `💰 ਪੱਕਾ ਕੁੱਲ ਬਿੱਲ: ₹${s.finalTotal}`,
+        `ਕਿਰਪਾ ਕਰਕੇ ਮੇਰਾ ਮਹੀਨਾਵਾਰ ਕਿਰਾਨਾ ਪੈਕ ਕਰਕੇ ਭੇਜ ਦਿਓ!`,
+      ].join("\n");
+
+      mkConfirmContent.innerHTML = `
+        <div class="rounded-2xl bg-gradient-to-br from-emerald-50 via-white to-blue-50 border-2 border-emerald-200 p-4 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-emerald-200">
+            <div>
+              <span class="inline-block bg-emerald-600 text-white text-[11px] font-extrabold px-2.5 py-0.5 rounded-full mb-1">
+                ਦੁਕਾਨਦਾਰ ਵੱਲੋਂ ਪੱਕੀ ਪਰਚੀ
+              </span>
+              <h3 class="font-extrabold text-royal-dark text-lg sm:text-xl leading-snug">
+                ਚੈੱਕ ਕਰੋ: ਕੀ ਸਾਰੇ ਸੌਦੇ ਅਤੇ ਰੇਟ ਸਹੀ ਹਨ?
+              </h3>
+            </div>
+            <div class="text-left sm:text-right text-xs font-bold text-slate-600">
+              <div>ਆਰਡਰ: <strong class="text-royal-dark">${escapeHtml(bill.orderId)}</strong></div>
+              <div>${escapeHtml(bill.customerName || "ਗ੍ਰਾਹਕ")} • ${escapeHtml(bill.customerAddress || "ਚਮਕੌਰ ਸਾਹਿਬ")}</div>
+            </div>
+          </div>
+
+          <div class="mt-4 space-y-2">
+            ${itemRows || `<div class="text-center py-6 text-slate-500 font-bold text-sm">ਕੋਈ ਸਮਾਨ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।</div>`}
+          </div>
+
+          <div class="mt-4 bg-white rounded-2xl p-4 border-2 border-blue-100 space-y-1.5 text-sm sm:text-base">
+            <div class="flex justify-between font-bold text-slate-600">
+              <span>ਸਮਾਨ ਦਾ ਜੋੜ (${s.availCount} ਆਈਟਮਾਂ):</span>
+              <span>₹${s.subtotal.toLocaleString("en-IN")}</span>
+            </div>
+            ${s.discount > 0 ? `
+              <div class="flex justify-between font-bold text-emerald-700">
+                <span>ਥੋਕ / ਖ਼ਾਸ ਛੋਟ:</span>
+                <span>-₹${s.discount.toLocaleString("en-IN")}</span>
+              </div>
+            ` : ""}
+            <div class="flex justify-between font-bold text-slate-600">
+              <span>ਡਿਲੀਵਰੀ ਚਾਰਜ:</span>
+              <span>${s.delivery > 0 ? "₹" + s.delivery.toLocaleString("en-IN") : "ਫ਼੍ਰੀ (₹0)"}</span>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between items-baseline">
+              <span class="font-extrabold text-royal-dark text-base sm:text-lg">ਪੱਕਾ ਕੁੱਲ ਬਿੱਲ:</span>
+              <span class="font-extrabold text-2xl sm:text-3xl text-emerald-700">₹${s.finalTotal.toLocaleString("en-IN")}</span>
+            </div>
+          </div>
+
+          <div class="mt-5 flex flex-col sm:flex-row gap-3">
+            <a id="mkConfirmApproveBtn" href="${buildWhatsAppUrl(confirmWaMsg)}" target="_blank" rel="noopener noreferrer" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#15803D] text-white font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl shadow-md text-center">
+              ✅ ਹਾਂ, ਸਾਰੇ ਸੌਦੇ ਸਹੀ ਹਨ (ਪੱਕਾ ਆਰਡਰ)
+            </a>
+            <button id="mkConfirmEditToggleBtn" type="button" class="btn-glossy flex-1 inline-flex items-center justify-center gap-2 bg-white text-brandOrange border-2 border-brandOrange font-extrabold text-base px-5 py-3.5 rounded-2xl">
+              ✏️ ਬਦਲਾਅ ਕਰਵਾਉਣਾ ਹੈ
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("mkConfirmApproveBtn").addEventListener("click", () => {
+        mkConfirmBanner.textContent = "✅ ਬਹੁਤ ਵਧੀਆ! ਤੁਹਾਡੇ ਵੱਲੋਂ ਪੁਸ਼ਟੀ WhatsApp 'ਤੇ ਖੋਲ੍ਹ ਦਿੱਤੀ ਗਈ ਹੈ।";
+        mkConfirmBanner.classList.remove("hidden");
+      });
+
+      document.getElementById("mkConfirmEditToggleBtn").addEventListener("click", () => {
+        mkConfirmNoteWrap.classList.toggle("hidden");
+        if (!mkConfirmNoteWrap.classList.contains("hidden")) {
+          mkConfirmChangeNote.focus();
+          updateChangeWaLink(bill);
+        }
+      });
+
+      function updateChangeWaLink(activeBill) {
+        const note = mkConfirmChangeNote.value.trim() || "ਕਿਰਪਾ ਕਰਕੇ ਸੌਦਿਆਂ ਵਿੱਚ ਬਦਲਾਅ ਕਰ ਦਿਓ।";
+        const msg = `✏️ ਸੌਦੇ ਬਦਲਾਅ ਦੀ ਬੇਨਤੀ (${activeBill.orderId})\nਗ੍ਰਾਹਕ: ${activeBill.customerName || "ਗ੍ਰਾਹਕ"}\n\nਬਦਲਾਅ:\n${note}`;
+        mkConfirmSendChangeBtn.href = buildWhatsAppUrl(msg);
+      }
+
+      mkConfirmChangeNote.oninput = () => updateChangeWaLink(bill);
+      updateChangeWaLink(bill);
+    }
+
+    function checkConfirmHash() {
+      const hash = window.location.hash || "";
+      if (hash.startsWith("#confirm=")) {
+        const token = hash.slice("#confirm=".length);
+        const decoded = decodeShareData(token);
+        const inflated = inflateSharePayload(decoded);
+        if (inflated) {
+          mkConfirmSnapshot = inflated;
+          switchMkTab("confirm");
+          const sec = document.getElementById("monthly-kirana");
+          if (sec) setTimeout(() => sec.scrollIntoView({ behavior: "smooth" }), 120);
+          return true;
+        }
+      }
+      return false;
+    }
+
+    window.addEventListener("hashchange", checkConfirmHash);
+    if (!checkConfirmHash()) {
+      renderMkCustomer();
+    }
+
+    const categories = [
+      "ਸਭ",
+      "ਕਿਰਾਨਾ ਤੇ ਰੋਜ਼ਾਨਾ ਸਮਾਨ",
+      "ਮਨਿਹਾਰੀ ਤੇ ਕਾਸਮੈਟਿਕਸ",
+      "ਫ਼ੈਸ਼ਨ ਤੇ ਕੱਪੜੇ",
+      "ਜੁੱਤੇ ਤੇ ਫ਼ੁਟਵੀਅਰ",
+      "ਪਤੰਗ ਤੇ ਸੀਜ਼ਨਲ",
+      "ਮੈਗਾ ਕੋਂਬੋ",
+    ];
+
+    const combos = [
+      {
+        title: "ਘਰ ਦਾ ਮਹੀਨਾਵਾਰ ਕਿਰਾਨਾ ਕੋਂਬੋ",
+        category: "ਕਿਰਾਨਾ ਤੇ ਰੋਜ਼ਾਨਾ ਸਮਾਨ",
+        items: "ਆਟਾ, ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ, ਮਸਾਲੇ, ਦਾਲ ਤੇ ਸਨੈਕਸ",
+        mrp: "₹1,999",
+        price: "₹1,199",
+        badge: "40% ਤੱਕ ਛੋਟ",
+        bg: "from-amber-100 via-yellow-50 to-orange-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <rect x="34" y="28" width="60" height="82" rx="14" fill="#F59E0B" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="44" y="48" width="40" height="32" rx="6" fill="#FEF3C7"/>
+            <text x="64" y="69" text-anchor="middle" fill="#92400E" font-size="14" font-weight="800">ਆਟਾ</text>
+            <rect x="104" y="22" width="40" height="88" rx="12" fill="#FACC15" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="114" y="10" width="20" height="14" rx="4" fill="#DC2626"/>
+            <circle cx="124" cy="68" r="12" fill="#FFFBEB"/>
+            <rect x="154" y="44" width="52" height="66" rx="10" fill="#EF4444" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="162" y="62" width="36" height="18" rx="4" fill="#FACC15"/>
+          </svg>`,
+      },
+      {
+        title: "ਮਨਿਹਾਰੀ ਤੇ ਸ਼ਿੰਗਾਰ ਗਿਫ਼ਟ ਪੈਕ",
+        category: "ਮਨਿਹਾਰੀ ਤੇ ਕਾਸਮੈਟਿਕਸ",
+        items: "ਲਿਪਸਟਿਕ, ਕੰਪੈਕਟ, ਚੂੜੀਆਂ ਤੇ ਡੇਲੀ ਕੇਅਰ",
+        mrp: "₹999",
+        price: "₹549",
+        badge: "45% ਤੱਕ ਛੋਟ",
+        bg: "from-pink-100 via-rose-50 to-purple-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <rect x="50" y="54" width="28" height="58" rx="6" fill="#1E293B" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M54 54L74 30V54H54Z" fill="#E11D48"/>
+            <circle cx="122" cy="74" r="34" fill="#EC4899" stroke="#FFFFFF" stroke-width="3"/>
+            <circle cx="122" cy="74" r="24" fill="#FBCFE8"/>
+            <circle cx="176" cy="54" r="20" fill="none" stroke="#FACC15" stroke-width="7"/>
+            <circle cx="182" cy="84" r="20" fill="none" stroke="#9333EA" stroke-width="7"/>
+          </svg>`,
+      },
+      {
+        title: "ਟ੍ਰੈਂਡੀ ਫ਼ੈਸ਼ਨ ਤੇ ਪਰਫ਼ਿਊਮ ਕੋਂਬੋ",
+        category: "ਫ਼ੈਸ਼ਨ ਤੇ ਕੱਪੜੇ",
+        items: "ਸਟਾਈਲਿਸ਼ ਟੀ-ਸ਼ਰਟ/ਸ਼ਰਟ + ਲੌਂਗ-ਲਾਸਟਿੰਗ ਪਰਫ਼ਿਊਮ",
+        mrp: "₹1,799",
+        price: "₹999",
+        badge: "44% ਤੱਕ ਛੋਟ",
+        bg: "from-indigo-100 via-blue-50 to-purple-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <path d="M62 28L40 46L54 66L66 58V108H126V58L138 66L152 46L130 28H110C106 38 86 38 82 28H62Z" fill="#1E40AF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M164 44H198V104C198 110 194 112 188 112H174C168 112 164 110 164 104V44Z" fill="#A855F7" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="172" y="26" width="18" height="18" rx="4" fill="#FACC15"/>
+            <rect x="170" y="64" width="22" height="24" rx="4" fill="#FFFFFF" opacity="0.9"/>
+          </svg>`,
+      },
+      {
+        title: "ਸਟਾਈਲਿਸ਼ ਸਨੀਕਰ + ਚਸ਼ਮੇ ਸੈੱਟ",
+        category: "ਜੁੱਤੇ ਤੇ ਫ਼ੁਟਵੀਅਰ",
+        items: "ਕੰਫ਼ਰਟੇਬਲ ਸਪੋਰਟਸ ਸਨੀਕਰ + UV ਧੁੱਪ ਵਾਲੇ ਚਸ਼ਮੇ",
+        mrp: "₹1,899",
+        price: "₹949",
+        badge: "50% ਤੱਕ ਛੋਟ",
+        bg: "from-orange-100 via-amber-50 to-blue-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <g transform="translate(26, 36)">
+              <path d="M8 52C20 38 44 26 60 12L80 30C96 38 116 42 130 48C140 52 140 66 126 68H14C4 68 4 58 8 52Z" fill="#F97316" stroke="#FFFFFF" stroke-width="3"/>
+              <rect x="8" y="58" width="128" height="14" rx="7" fill="#FFFFFF"/>
+            </g>
+            <g transform="translate(130, 18)">
+              <rect x="0" y="0" width="32" height="22" rx="8" fill="#0F172A" stroke="#FACC15" stroke-width="3"/>
+              <rect x="42" y="0" width="32" height="22" rx="8" fill="#0F172A" stroke="#FACC15" stroke-width="3"/>
+              <path d="M32 9H42" stroke="#FACC15" stroke-width="3"/>
+            </g>
+          </svg>`,
+      },
+      {
+        title: "ਪਤੰਗਾਂ ਤੇ ਫਿਰਕੀ ਤਿਉਹਾਰ ਪੈਕ",
+        category: "ਪਤੰਗ ਤੇ ਸੀਜ਼ਨਲ",
+        items: "20 ਰੰਗ-ਬਿਰੰਗੀਆਂ ਪਤੰਗਾਂ + ਮਜ਼ਬੂਤ ਫਿਰਕੀ ਡੋਰ",
+        mrp: "₹799",
+        price: "₹449",
+        badge: "44% ਤੱਕ ਛੋਟ",
+        bg: "from-yellow-100 via-orange-50 to-green-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <polygon points="88,12 136,56 88,100 40,56" fill="#F97316" stroke="#FFFFFF" stroke-width="3"/>
+            <polygon points="88,12 136,56 88,56" fill="#FACC15"/>
+            <polygon points="40,56 88,100 88,56" fill="#2563EB"/>
+            <polygon points="88,100 74,118 102,118" fill="#EC4899"/>
+            <g transform="translate(158, 32)">
+              <rect x="6" y="8" width="28" height="62" rx="6" fill="#F59E0B" stroke="#92400E" stroke-width="2"/>
+              <rect x="0" y="6" width="40" height="8" rx="3" fill="#78350F"/>
+              <rect x="0" y="64" width="40" height="8" rx="3" fill="#78350F"/>
+              <line x1="8" y1="24" x2="32" y2="24" stroke="#FFFFFF" stroke-width="3"/>
+              <line x1="8" y1="36" x2="32" y2="36" stroke="#EF4444" stroke-width="3"/>
+              <line x1="8" y1="48" x2="32" y2="48" stroke="#FFFFFF" stroke-width="3"/>
+            </g>
+          </svg>`,
+      },
+      {
+        title: "ਚਮਕੌਰ ਸਾਹਿਬ ਫ਼ੈਮਿਲੀ ਮੈਗਾ ਕੋਂਬੋ",
+        category: "ਮੈਗਾ ਕੋਂਬੋ",
+        items: "ਕਿਰਾਨਾ + ਮਨਿਹਾਰੀ + ਫ਼ੈਸ਼ਨ + ਜੁੱਤੇ (ਆਲ-ਇਨ-ਵਨ ਪੈਕ)",
+        mrp: "₹3,999",
+        price: "₹1,999",
+        badge: "50% ਤੱਕ ਛੋਟ",
+        bg: "from-blue-100 via-indigo-50 to-orange-100",
+        svg: `
+          <svg viewBox="0 0 240 130" class="w-full h-36">
+            <rect x="34" y="42" width="172" height="72" rx="18" fill="#1E40AF" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="34" y="42" width="172" height="24" rx="10" fill="#2563EB"/>
+            <rect x="112" y="42" width="16" height="72" fill="#FACC15"/>
+            <circle cx="120" cy="40" r="14" fill="#F97316" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M123 26L113 41H120L117 54L128 38H121L123 26Z" fill="#FACC15"/>
+            <text x="74" y="88" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">ਕਿਰਾਨਾ</text>
+            <text x="166" y="88" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">ਫ਼ੈਸ਼ਨ</text>
+          </svg>`,
+      },
+    ];
+
+    let activeCategory = "ਸਭ";
+    const filterTabsEl = document.getElementById("filterTabs");
+    const combosGridEl = document.getElementById("combosGrid");
+
+    function renderFilterTabs() {
+      filterTabsEl.innerHTML = categories
+        .map((cat) => {
+          const isActive = cat === activeCategory;
+          const classes = isActive
+            ? "bg-royal text-white shadow-sm border-royal"
+            : "bg-white text-slate-700 border-slate-200";
+          return `
+            <button type="button" data-cat="${cat}" class="shrink-0 px-4 py-2 rounded-full border-2 font-bold text-sm whitespace-nowrap ${classes}">
+              ${cat}
+            </button>
+          `;
+        })
+        .join("");
+
+      filterTabsEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          renderFilterTabs();
+          renderCombos();
+        });
+      });
+    }
+
+    function renderCombos() {
+      const list = activeCategory === "ਸਭ" ? combos : combos.filter((c) => c.category === activeCategory);
+      combosGridEl.innerHTML = list
+        .map((combo) => {
+          const orderMsg = `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ COMBO APP (ਚਮਕੌਰ ਸਾਹਿਬ) ਤੋਂ "${combo.title}" (${combo.price}) ਆਰਡਰ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹਾਂ।`;
+          return `
+            <article class="combo-card-enter card-4d bg-white rounded-[24px] overflow-hidden border-2 border-white flex flex-col justify-between">
+              <div>
+                <div class="relative bg-gradient-to-br ${combo.bg} p-4 flex items-center justify-center border-b border-slate-100">
+                  <span class="absolute top-3 left-3 bg-gradient-to-r from-[#FACC15] to-[#F59E0B] text-royal-dark font-extrabold text-xs px-3 py-1 rounded-full shadow-sm border border-white">
+                    ${combo.badge}
+                  </span>
+                  ${combo.svg}
+                </div>
+                <div class="p-4 sm:p-5">
+                  <span class="inline-block text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                    ਚਮਕੌਰ ਸਾਹਿਬ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ
+                  </span>
+                  <h3 class="mt-2 font-extrabold text-lg sm:text-xl text-royal-dark leading-snug">
+                    ${combo.title}
+                  </h3>
+                  <p class="mt-1 text-slate-600 font-semibold text-sm leading-relaxed">
+                    ${combo.items}
+                  </p>
+                </div>
+              </div>
+              <div class="px-4 pb-4 sm:px-5 sm:pb-5 pt-2">
+                <div class="flex items-end justify-between mb-3 bg-blue-50/70 rounded-xl px-3 py-2 border border-blue-100">
+                  <div>
+                    <div class="text-[11px] text-slate-500 font-bold">MRP</div>
+                    <div class="text-sm font-bold text-slate-400 line-through">${combo.mrp}</div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-[11px] text-brandOrange font-extrabold">ਕੋਂਬੋ ਰੇਟ</div>
+                    <div class="text-2xl font-extrabold text-royal leading-none">${combo.price}</div>
+                  </div>
+                </div>
+                <a href="${buildWhatsAppUrl(orderMsg)}" target="_blank" rel="noopener noreferrer" class="btn-glossy w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#16A34A] to-[#EA580C] text-white font-extrabold text-sm sm:text-base py-3 rounded-xl shadow-sm">
+                  WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ →
+                </a>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    renderFilterTabs();
+    renderCombos();
+  </script>
+</body>
+</html>
